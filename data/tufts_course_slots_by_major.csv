@@ -1,0 +1,28 @@
+major_group,representative_major,degree_program,gen_writing,gen_language_culture,gen_world_civ,gen_distribution_or_hass,gen_other,general_total_max,major_support_courses,major_core_elective_min,major_core_elective_max,major_breadth_courses,major_total_min,major_total_max,prerequisites_not_counted,all_required_slots_max,notes
+Psychology & brain science,Psychology (BA/BS),A&S BA/BS,2,6,1,10,0,19,2,9,9,0,11,11,0,30,Support = 2 related-field courses
+Computer science & data,"Computer Science (BA/BS, A&S)",A&S BA/BS,2,6,1,10,0,19,2,8,8,0,10,10,0,29,Support = linear algebra and discrete math
+Computer science & data,Computer Science (BSCS),SoE BS,1,0,0,7,2,10,9,14,14,2,25,25,0,35,Also fixes an ethics course and technical writing inside the general HASS credits
+Computer science & data,Data Science (BSDS),SoE BS,1,0,0,7,2,10,11,11,11,3,25,25,0,35,Also fixes an ethics course inside the general HASS credits
+Biology & biochemistry,Biology (BS),A&S BA/BS,2,6,1,10,0,19,2,10,10,0,12,12,0,31,Support = 2 chemistry or 2 physics
+Politics & international affairs,International Relations (BA),A&S BA/BS,2,6,1,10,0,19,0,11,11,0,11,11,0,30,"5 core + 6 thematic concentration; plus up to 8 semesters of language, overlapping the A&S language requirement"
+Economics,Economics (BA),A&S BA/BS,2,6,1,10,0,19,1,9,9,0,10,10,1,30,Support = calculus; prerequisite = principles of economics
+Visual arts & architecture,Studio Art (BFA),SMFA BFA,2,1,0,3,8,14,0,25,25,0,25,25,0,39,"76 studio credits, about 25 courses at 3 credits; art history is counted in general requirements"
+"Health, child development & education",Community Health (BA),A&S BA/BS,2,6,1,10,0,19,0,12,12,0,12,12,0,31,7 core + 5 electives
+"Literature, film & media",English (BA),A&S BA/BS,2,6,1,10,0,19,0,10,10,0,10,10,0,29,
+Mechanical & general engineering,Mechanical Engineering (BSME),SoE BS,1,0,0,7,2,10,8,19,19,0,27,27,0,37,
+Biomedical & chemical engineering,Biomedical Engineering (BSBME),SoE BS,1,0,0,7,2,10,9,17,18,0,26,27,0,37,Range depends on capstone option; includes one 1-credit course
+Biomedical & chemical engineering,Chemical Engineering (BSCHE),SoE BS,1,0,0,7,2,10,13,16,16,0,29,29,0,39,Support includes three 2-credit lab courses
+Environmental & earth science,Applied Environmental Studies (BA/BS),A&S BA/BS,2,6,1,10,0,19,0,15,15,0,15,15,0,34,Plus a required 100-hour internship
+Human factors,Human Factors Engineering (BS),SoE BS,1,0,0,7,2,10,8,19,19,0,27,27,0,37,Also fixes technical communication inside the general HASS credits
+Society & culture,Sociology (BA),A&S BA/BS,2,6,1,10,0,19,0,10,10,0,10,10,0,29,
+Languages & area studies,Spanish Cultural Studies (BA),A&S BA/BS,2,6,1,10,0,19,0,10,10,0,10,10,0,29,
+Mathematics,Mathematics (BA/BS),A&S BA/BS,2,6,1,10,0,19,0,10,10,0,10,10,2,31,Prerequisites = Calculus I and II
+History,History (BA),A&S BA/BS,2,6,1,10,0,19,0,10,10,0,10,10,0,29,
+Physics,Physics (BS),A&S BA/BS,2,6,1,10,0,19,2,8,8,0,10,10,2,31,Support = 2 math; prerequisites = general physics I and II
+Civil & environmental engineering,Civil Engineering (BSCE),SoE BS,1,0,0,7,2,10,6,22,22,0,28,28,0,38,
+Philosophy & religion,Philosophy (BA),A&S BA/BS,2,6,1,10,0,19,0,10,10,0,10,10,0,29,
+Electrical & computer engineering,Electrical Engineering (BSEE),SoE BS,1,0,0,7,2,10,11,16,16,0,27,27,0,37,Requires both intro computing courses; the second is counted here
+Chemistry,Chemistry (BS),A&S BA/BS,2,6,1,10,0,19,4,13,13,0,17,17,0,36,Support = 2 math and 2 physics; several core entries are lab courses
+Performing arts,"Music, Sound, and Culture (BA)",A&S BA/BS,2,6,1,10,0,19,0,11,11,0,11,11,0,30,
+Classics & ancient world,Classical Studies (BA),A&S BA/BS,2,6,1,10,0,19,2,8,8,0,10,10,0,29,Support = 2 Sanskrit or related-field courses; closed to new declarations
+Ungrouped,Interdisciplinary Studies (BA/BS),A&S BA/BS,2,6,1,10,0,19,,,,,,,,,Self-designed; no fixed count
