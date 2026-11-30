@@ -1,0 +1,1057 @@
+source,target,apple_distance_m,apple_time_s,straight_line_m,source_offset_m,target_offset_m,source_tier,target_tier,review_flags
+26 Winthrop Street,CLIC (574 Boston Ave),1250,998,1047,34,39,classroom,classroom,triangle_violation_gt25m
+26 Winthrop Street,Aidekman Arts Center,1013,856,765,34,30,classroom,classroom,triangle_violation_gt25m
+26 Winthrop Street,Tsungming Tu Complex (TTC),1007,828,720,34,35,classroom,classroom,triangle_violation_gt25m
+26 Winthrop Street,Barnum Hall,497,466,360,34,20,classroom,classroom,triangle_violation_gt25m
+26 Winthrop Street,Braker Hall,541,477,523,34,24,classroom,classroom,
+26 Winthrop Street,Bromfield-Pearson,1027,828,771,34,13,classroom,classroom,triangle_violation_gt25m
+26 Winthrop Street,Cabot Center,440,398,299,34,19,classroom,classroom,triangle_violation_gt25m
+26 Winthrop Street,East Hall,535,480,465,34,12,classroom,classroom,triangle_violation_gt25m
+26 Winthrop Street,Eaton Hall,615,537,534,34,24,classroom,classroom,triangle_violation_gt25m
+26 Winthrop Street,Eliot-Pearson,1018,858,695,34,19,classroom,classroom,
+26 Winthrop Street,Goddard Hall,457,416,321,34,26,classroom,classroom,triangle_violation_gt25m
+26 Winthrop Street,Granoff Music Center,1017,838,750,34,20,classroom,classroom,triangle_violation_gt25m
+26 Winthrop Street,Halligan Hall,976,773,598,34,25,classroom,classroom,triangle_violation_gt25m
+26 Winthrop Street,Jackson Gym,1066,891,698,34,26,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+26 Winthrop Street,Joyce Cummings Center (JCC),863,695,607,34,31,classroom,classroom,
+26 Winthrop Street,Lane Hall,312,297,293,34,16,classroom,classroom,
+26 Winthrop Street,Lincoln Filene Hall,600,524,555,34,26,classroom,classroom,triangle_violation_gt25m
+26 Winthrop Street,Miner Hall,688,592,603,34,17,classroom,classroom,triangle_violation_gt25m
+26 Winthrop Street,Mugar Hall,441,407,289,34,18,classroom,classroom,
+26 Winthrop Street,Olin Center,310,315,272,34,28,classroom,classroom,
+26 Winthrop Street,Paige Hall,688,592,594,34,17,classroom,classroom,triangle_violation_gt25m
+26 Winthrop Street,Pearson Chemical Laboratory,851,724,643,34,18,classroom,classroom,triangle_violation_gt25m
+26 Winthrop Street,Science and Technology Center,1424,1140,1110,34,25,classroom,classroom,
+26 Winthrop Street,Tisch Library,714,611,575,34,32,classroom,classroom,triangle_violation_gt25m
+26 Winthrop Street,Dana Laboratory,419,392,337,34,22,classroom,secondary,triangle_violation_gt25m
+26 Winthrop Street,Michael Laboratory,917,777,655,34,20,classroom,secondary,triangle_violation_gt25m
+26 Winthrop Street,Bray Laboratory,990,803,799,34,30,classroom,secondary,triangle_violation_gt25m
+26 Winthrop Street,Psychology Building,943,755,730,34,10,classroom,secondary,triangle_violation_gt25m
+26 Winthrop Street,Packard Hall,476,442,407,34,18,classroom,secondary,triangle_violation_gt25m
+26 Winthrop Street,Dowling Hall,613,525,443,34,35,classroom,secondary,
+26 Winthrop Street,Balch Arena Theater,1112,916,725,34,30,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+26 Winthrop Street,Tisch Sports and Fitness Center,1092,900,632,34,50,classroom,secondary,direction_mismatch_gt50m
+CLIC (574 Boston Ave),26 Winthrop Street,1244,1043,1047,41,34,classroom,classroom,triangle_violation_gt25m
+CLIC (574 Boston Ave),Aidekman Arts Center,637,548,436,41,30,classroom,classroom,triangle_violation_gt25m
+CLIC (574 Boston Ave),Tsungming Tu Complex (TTC),300,289,328,41,35,classroom,classroom,shorter_than_straight_line;triangle_violation_gt25m
+CLIC (574 Boston Ave),Barnum Hall,800,738,700,41,20,classroom,classroom,triangle_violation_gt25m
+CLIC (574 Boston Ave),Braker Hall,584,553,528,41,24,classroom,classroom,triangle_violation_gt25m
+CLIC (574 Boston Ave),Bromfield-Pearson,320,289,276,41,13,classroom,classroom,triangle_violation_gt25m
+CLIC (574 Boston Ave),Cabot Center,864,778,772,41,19,classroom,classroom,triangle_violation_gt25m
+CLIC (574 Boston Ave),East Hall,642,598,584,41,12,classroom,classroom,triangle_violation_gt25m
+CLIC (574 Boston Ave),Eaton Hall,575,550,515,41,24,classroom,classroom,triangle_violation_gt25m
+CLIC (574 Boston Ave),Eliot-Pearson,894,726,748,41,19,classroom,classroom,triangle_violation_gt25m
+CLIC (574 Boston Ave),Goddard Hall,877,824,763,41,26,classroom,classroom,triangle_violation_gt25m
+CLIC (574 Boston Ave),Granoff Music Center,489,434,372,41,20,classroom,classroom,
+CLIC (574 Boston Ave),Halligan Hall,601,520,549,41,25,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+CLIC (574 Boston Ave),Jackson Gym,768,646,472,41,26,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+CLIC (574 Boston Ave),Joyce Cummings Center (JCC),496,448,498,41,31,classroom,classroom,triangle_violation_gt25m
+CLIC (574 Boston Ave),Lane Hall,880,779,771,41,16,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+CLIC (574 Boston Ave),Lincoln Filene Hall,560,536,497,41,26,classroom,classroom,triangle_violation_gt25m
+CLIC (574 Boston Ave),Miner Hall,502,474,444,41,17,classroom,classroom,triangle_violation_gt25m
+CLIC (574 Boston Ave),Mugar Hall,942,827,811,41,18,classroom,classroom,
+CLIC (574 Boston Ave),Olin Center,840,769,782,41,29,classroom,classroom,triangle_violation_gt25m
+CLIC (574 Boston Ave),Paige Hall,501,474,455,41,17,classroom,classroom,
+CLIC (574 Boston Ave),Pearson Chemical Laboratory,677,586,548,41,15,classroom,classroom,
+CLIC (574 Boston Ave),Science and Technology Center,272,246,71,37,25,classroom,classroom,large_detour
+CLIC (574 Boston Ave),Tisch Library,603,567,485,41,32,classroom,classroom,triangle_violation_gt25m
+CLIC (574 Boston Ave),Dana Laboratory,799,726,723,41,21,classroom,secondary,triangle_violation_gt25m
+CLIC (574 Boston Ave),Michael Laboratory,733,624,566,41,18,classroom,secondary,
+CLIC (574 Boston Ave),Bray Laboratory,228,221,258,41,30,classroom,secondary,shorter_than_straight_line
+CLIC (574 Boston Ave),Psychology Building,347,302,332,41,10,classroom,secondary,triangle_violation_gt25m
+CLIC (574 Boston Ave),Packard Hall,730,669,641,41,15,classroom,secondary,triangle_violation_gt25m
+CLIC (574 Boston Ave),Dowling Hall,630,550,637,41,35,classroom,secondary,
+CLIC (574 Boston Ave),Balch Arena Theater,759,642,439,41,30,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+CLIC (574 Boston Ave),Tisch Sports and Fitness Center,751,655,606,41,50,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Aidekman Arts Center,26 Winthrop Street,1013,886,765,30,34,classroom,classroom,triangle_violation_gt25m
+Aidekman Arts Center,CLIC (574 Boston Ave),633,539,436,30,39,classroom,classroom,triangle_violation_gt25m
+Aidekman Arts Center,Tsungming Tu Complex (TTC),431,389,294,30,35,classroom,classroom,triangle_violation_gt25m
+Aidekman Arts Center,Barnum Hall,643,591,412,30,20,classroom,classroom,triangle_violation_gt25m
+Aidekman Arts Center,Braker Hall,437,432,382,30,24,classroom,classroom,
+Aidekman Arts Center,Bromfield-Pearson,408,357,283,30,13,classroom,classroom,triangle_violation_gt25m
+Aidekman Arts Center,Cabot Center,715,652,467,30,19,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Aidekman Arts Center,East Hall,495,477,402,30,12,classroom,classroom,
+Aidekman Arts Center,Eaton Hall,428,429,310,30,24,classroom,classroom,
+Aidekman Arts Center,Eliot-Pearson,968,795,808,30,19,classroom,classroom,triangle_violation_gt25m
+Aidekman Arts Center,Goddard Hall,638,594,445,30,26,classroom,classroom,triangle_violation_gt25m
+Aidekman Arts Center,Granoff Music Center,93,107,93,30,18,classroom,classroom,
+Aidekman Arts Center,Halligan Hall,675,578,539,30,25,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Aidekman Arts Center,Jackson Gym,131,140,68,30,26,classroom,classroom,direction_mismatch_gt50m
+Aidekman Arts Center,Joyce Cummings Center (JCC),570,507,474,30,31,classroom,classroom,triangle_violation_gt25m
+Aidekman Arts Center,Lane Hall,733,658,566,30,16,classroom,classroom,triangle_violation_gt25m
+Aidekman Arts Center,Lincoln Filene Hall,413,415,370,30,26,classroom,classroom,
+Aidekman Arts Center,Miner Hall,360,368,300,30,21,classroom,classroom,
+Aidekman Arts Center,Mugar Hall,707,645,482,30,18,classroom,classroom,triangle_violation_gt25m
+Aidekman Arts Center,Olin Center,693,648,499,30,29,classroom,classroom,
+Aidekman Arts Center,Paige Hall,401,402,334,30,17,classroom,classroom,triangle_violation_gt25m
+Aidekman Arts Center,Pearson Chemical Laboratory,282,263,135,30,15,classroom,classroom,triangle_violation_gt25m
+Aidekman Arts Center,Science and Technology Center,937,770,506,30,25,classroom,classroom,triangle_violation_gt25m
+Aidekman Arts Center,Tisch Library,364,376,243,30,32,classroom,classroom,direction_mismatch_gt50m
+Aidekman Arts Center,Dana Laboratory,692,633,435,30,22,classroom,secondary,triangle_violation_gt25m
+Aidekman Arts Center,Michael Laboratory,241,225,141,30,18,classroom,secondary,
+Aidekman Arts Center,Bray Laboratory,466,417,353,30,30,classroom,secondary,triangle_violation_gt25m
+Aidekman Arts Center,Psychology Building,541,462,362,30,10,classroom,secondary,triangle_violation_gt25m
+Aidekman Arts Center,Packard Hall,560,531,431,30,15,classroom,secondary,
+Aidekman Arts Center,Dowling Hall,704,592,502,30,35,classroom,secondary,triangle_violation_gt25m
+Aidekman Arts Center,Balch Arena Theater,122,137,46,30,30,classroom,secondary,
+Aidekman Arts Center,Tisch Sports and Fitness Center,825,714,634,30,50,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Tsungming Tu Complex (TTC),26 Winthrop Street,967,836,720,35,34,classroom,classroom,triangle_violation_gt25m
+Tsungming Tu Complex (TTC),CLIC (574 Boston Ave),307,278,328,35,39,classroom,classroom,shorter_than_straight_line;triangle_violation_gt25m
+Tsungming Tu Complex (TTC),Aidekman Arts Center,431,381,294,35,30,classroom,classroom,triangle_violation_gt25m
+Tsungming Tu Complex (TTC),Barnum Hall,563,543,380,35,20,classroom,classroom,
+Tsungming Tu Complex (TTC),Braker Hall,347,359,202,35,24,classroom,classroom,
+Tsungming Tu Complex (TTC),Bromfield-Pearson,20,51,54,35,13,classroom,classroom,shorter_than_straight_line
+Tsungming Tu Complex (TTC),Cabot Center,627,584,453,35,19,classroom,classroom,
+Tsungming Tu Complex (TTC),East Hall,405,403,256,35,12,classroom,classroom,
+Tsungming Tu Complex (TTC),Eaton Hall,338,356,191,35,24,classroom,classroom,
+Tsungming Tu Complex (TTC),Eliot-Pearson,657,558,535,35,19,classroom,classroom,
+Tsungming Tu Complex (TTC),Goddard Hall,683,625,448,35,26,classroom,classroom,triangle_violation_gt25m
+Tsungming Tu Complex (TTC),Granoff Music Center,282,267,203,35,20,classroom,classroom,
+Tsungming Tu Complex (TTC),Halligan Hall,364,342,277,35,25,classroom,classroom,direction_mismatch_gt50m
+Tsungming Tu Complex (TTC),Jackson Gym,561,479,278,35,26,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Tsungming Tu Complex (TTC),Joyce Cummings Center (JCC),259,270,212,35,31,classroom,classroom,
+Tsungming Tu Complex (TTC),Lane Hall,760,659,445,35,16,classroom,classroom,triangle_violation_gt25m
+Tsungming Tu Complex (TTC),Lincoln Filene Hall,323,341,172,35,26,classroom,classroom,
+Tsungming Tu Complex (TTC),Miner Hall,265,280,117,35,17,classroom,classroom,
+Tsungming Tu Complex (TTC),Mugar Hall,798,694,498,35,18,classroom,classroom,triangle_violation_gt25m
+Tsungming Tu Complex (TTC),Olin Center,603,575,458,35,29,classroom,classroom,
+Tsungming Tu Complex (TTC),Paige Hall,265,279,128,35,17,classroom,classroom,
+Tsungming Tu Complex (TTC),Pearson Chemical Laboratory,470,419,330,35,15,classroom,classroom,
+Tsungming Tu Complex (TTC),Science and Technology Center,590,476,390,35,25,classroom,classroom,triangle_violation_gt25m
+Tsungming Tu Complex (TTC),Tisch Library,367,373,180,35,32,classroom,classroom,
+Tsungming Tu Complex (TTC),Dana Laboratory,562,532,402,35,21,classroom,secondary,
+Tsungming Tu Complex (TTC),Michael Laboratory,526,457,359,35,18,classroom,secondary,
+Tsungming Tu Complex (TTC),Bray Laboratory,46,86,91,35,30,classroom,secondary,shorter_than_straight_line
+Tsungming Tu Complex (TTC),Psychology Building,111,124,68,35,10,classroom,secondary,
+Tsungming Tu Complex (TTC),Packard Hall,493,474,314,35,15,classroom,secondary,triangle_violation_gt25m
+Tsungming Tu Complex (TTC),Dowling Hall,394,366,318,35,35,classroom,secondary,
+Tsungming Tu Complex (TTC),Balch Arena Theater,553,475,262,35,30,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Tsungming Tu Complex (TTC),Tisch Sports and Fitness Center,514,477,364,35,50,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Barnum Hall,26 Winthrop Street,497,439,360,20,34,classroom,classroom,triangle_violation_gt25m
+Barnum Hall,CLIC (574 Boston Ave),807,685,700,20,39,classroom,classroom,triangle_violation_gt25m
+Barnum Hall,Aidekman Arts Center,643,524,412,20,30,classroom,classroom,triangle_violation_gt25m
+Barnum Hall,Tsungming Tu Complex (TTC),563,501,380,20,35,classroom,classroom,
+Barnum Hall,Braker Hall,242,233,214,20,24,classroom,classroom,
+Barnum Hall,Bromfield-Pearson,583,502,427,20,13,classroom,classroom,
+Barnum Hall,Cabot Center,118,145,73,20,19,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Barnum Hall,East Hall,206,206,162,20,12,classroom,classroom,
+Barnum Hall,Eaton Hall,225,220,189,20,24,classroom,classroom,
+Barnum Hall,Eliot-Pearson,915,762,592,20,19,classroom,classroom,
+Barnum Hall,Goddard Hall,76,116,74,20,26,classroom,classroom,
+Barnum Hall,Granoff Music Center,497,417,390,20,20,classroom,classroom,
+Barnum Hall,Halligan Hall,622,545,372,20,25,classroom,classroom,direction_mismatch_gt50m
+Barnum Hall,Jackson Gym,613,501,345,20,26,classroom,classroom,direction_mismatch_gt50m
+Barnum Hall,Joyce Cummings Center (JCC),517,464,344,20,31,classroom,classroom,
+Barnum Hall,Lane Hall,290,289,180,20,16,classroom,classroom,triangle_violation_gt25m
+Barnum Hall,Lincoln Filene Hall,268,255,241,20,26,classroom,classroom,
+Barnum Hall,Miner Hall,299,275,264,20,17,classroom,classroom,
+Barnum Hall,Mugar Hall,175,189,122,20,18,classroom,classroom,triangle_violation_gt25m
+Barnum Hall,Olin Center,118,156,88,20,29,classroom,classroom,triangle_violation_gt25m
+Barnum Hall,Paige Hall,299,275,266,20,17,classroom,classroom,
+Barnum Hall,Pearson Chemical Laboratory,363,318,304,20,18,classroom,classroom,
+Barnum Hall,Science and Technology Center,1090,883,766,20,25,classroom,classroom,triangle_violation_gt25m
+Barnum Hall,Tisch Library,354,319,217,20,32,classroom,classroom,
+Barnum Hall,Dana Laboratory,38,70,24,20,21,classroom,secondary,
+Barnum Hall,Michael Laboratory,434,368,323,20,18,classroom,secondary,
+Barnum Hall,Bray Laboratory,546,493,468,20,30,classroom,secondary,
+Barnum Hall,Psychology Building,554,485,408,20,10,classroom,secondary,
+Barnum Hall,Packard Hall,151,164,117,20,18,classroom,secondary,
+Barnum Hall,Dowling Hall,651,559,222,20,35,classroom,secondary,large_detour;triangle_violation_gt25m
+Barnum Hall,Balch Arena Theater,623,512,370,20,30,classroom,secondary,direction_mismatch_gt50m
+Barnum Hall,Tisch Sports and Fitness Center,772,681,451,20,50,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Braker Hall,26 Winthrop Street,541,458,523,24,34,classroom,classroom,
+Braker Hall,CLIC (574 Boston Ave),590,505,528,24,39,classroom,classroom,triangle_violation_gt25m
+Braker Hall,Aidekman Arts Center,437,386,382,24,30,classroom,classroom,
+Braker Hall,Tsungming Tu Complex (TTC),347,332,202,24,35,classroom,classroom,
+Braker Hall,Barnum Hall,242,235,214,24,20,classroom,classroom,
+Braker Hall,Bromfield-Pearson,367,332,256,24,13,classroom,classroom,
+Braker Hall,Cabot Center,306,276,284,24,19,classroom,classroom,triangle_violation_gt25m
+Braker Hall,East Hall,57,78,58,24,12,classroom,classroom,
+Braker Hall,Eaton Hall,90,107,78,24,24,classroom,classroom,
+Braker Hall,Eliot-Pearson,698,582,447,24,19,classroom,classroom,
+Braker Hall,Goddard Hall,319,321,288,24,26,classroom,classroom,triangle_violation_gt25m
+Braker Hall,Granoff Music Center,326,297,315,24,20,classroom,classroom,
+Braker Hall,Halligan Hall,405,366,186,24,25,classroom,classroom,direction_mismatch_gt50m
+Braker Hall,Jackson Gym,568,483,331,24,26,classroom,classroom,direction_mismatch_gt50m
+Braker Hall,Joyce Cummings Center (JCC),301,284,139,24,31,classroom,classroom,
+Braker Hall,Lane Hall,261,231,243,24,16,classroom,classroom,
+Braker Hall,Lincoln Filene Hall,24,53,32,24,26,classroom,classroom,
+Braker Hall,Miner Hall,82,95,96,24,17,classroom,classroom,shorter_than_straight_line
+Braker Hall,Mugar Hall,417,394,336,24,18,classroom,classroom,triangle_violation_gt25m
+Braker Hall,Olin Center,281,266,274,24,29,classroom,classroom,triangle_violation_gt25m
+Braker Hall,Paige Hall,82,95,74,24,17,classroom,classroom,
+Braker Hall,Pearson Chemical Laboratory,382,353,338,24,18,classroom,classroom,
+Braker Hall,Science and Technology Center,874,704,588,24,25,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Braker Hall,Tisch Library,138,140,142,24,32,classroom,classroom,
+Braker Hall,Dana Laboratory,240,223,231,24,21,classroom,secondary,
+Braker Hall,Michael Laboratory,453,403,368,24,18,classroom,secondary,
+Braker Hall,Bray Laboratory,330,313,276,24,30,classroom,secondary,
+Braker Hall,Psychology Building,338,306,207,24,10,classroom,secondary,
+Braker Hall,Packard Hall,102,113,118,24,15,classroom,secondary,shorter_than_straight_line
+Braker Hall,Dowling Hall,435,380,126,24,35,classroom,secondary,large_detour
+Braker Hall,Balch Arena Theater,559,479,336,24,30,classroom,secondary,direction_mismatch_gt50m
+Braker Hall,Tisch Sports and Fitness Center,556,501,281,24,50,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Bromfield-Pearson,26 Winthrop Street,987,834,771,13,34,classroom,classroom,triangle_violation_gt25m
+Bromfield-Pearson,CLIC (574 Boston Ave),327,276,276,13,39,classroom,classroom,triangle_violation_gt25m
+Bromfield-Pearson,Aidekman Arts Center,408,348,283,13,30,classroom,classroom,triangle_violation_gt25m
+Bromfield-Pearson,Tsungming Tu Complex (TTC),20,49,54,13,35,classroom,classroom,shorter_than_straight_line
+Bromfield-Pearson,Barnum Hall,583,542,427,13,20,classroom,classroom,
+Bromfield-Pearson,Braker Hall,367,357,256,13,24,classroom,classroom,
+Bromfield-Pearson,Cabot Center,647,582,500,13,19,classroom,classroom,
+Bromfield-Pearson,East Hall,425,402,309,13,12,classroom,classroom,
+Bromfield-Pearson,Eaton Hall,358,354,239,13,24,classroom,classroom,
+Bromfield-Pearson,Eliot-Pearson,677,556,574,13,19,classroom,classroom,
+Bromfield-Pearson,Goddard Hall,661,592,492,13,26,classroom,classroom,triangle_violation_gt25m
+Bromfield-Pearson,Granoff Music Center,259,234,191,13,20,classroom,classroom,
+Bromfield-Pearson,Halligan Hall,384,340,324,13,25,classroom,classroom,direction_mismatch_gt50m
+Bromfield-Pearson,Jackson Gym,539,445,280,13,26,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Bromfield-Pearson,Joyce Cummings Center (JCC),279,268,261,13,31,classroom,classroom,
+Bromfield-Pearson,Lane Hall,780,657,499,13,16,classroom,classroom,triangle_violation_gt25m
+Bromfield-Pearson,Lincoln Filene Hall,343,340,226,13,26,classroom,classroom,
+Bromfield-Pearson,Miner Hall,285,278,168,13,17,classroom,classroom,
+Bromfield-Pearson,Mugar Hall,713,627,542,13,18,classroom,classroom,
+Bromfield-Pearson,Olin Center,623,573,507,13,29,classroom,classroom,
+Bromfield-Pearson,Paige Hall,285,278,182,13,17,classroom,classroom,
+Bromfield-Pearson,Pearson Chemical Laboratory,448,386,340,13,15,classroom,classroom,
+Bromfield-Pearson,Science and Technology Center,610,475,340,13,25,classroom,classroom,triangle_violation_gt25m
+Bromfield-Pearson,Tisch Library,387,371,218,13,32,classroom,classroom,direction_mismatch_gt50m
+Bromfield-Pearson,Dana Laboratory,582,530,449,13,21,classroom,secondary,
+Bromfield-Pearson,Michael Laboratory,504,423,368,13,18,classroom,secondary,
+Bromfield-Pearson,Bray Laboratory,66,84,71,13,30,classroom,secondary,
+Bromfield-Pearson,Psychology Building,131,123,96,13,10,classroom,secondary,
+Bromfield-Pearson,Packard Hall,513,473,366,13,15,classroom,secondary,triangle_violation_gt25m
+Bromfield-Pearson,Dowling Hall,414,364,372,13,35,classroom,secondary,
+Bromfield-Pearson,Balch Arena Theater,530,442,258,13,30,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Bromfield-Pearson,Tisch Sports and Fitness Center,534,475,406,13,50,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Cabot Center,26 Winthrop Street,428,367,299,30,34,classroom,classroom,triangle_violation_gt25m
+Cabot Center,CLIC (574 Boston Ave),865,753,772,32,39,classroom,classroom,triangle_violation_gt25m
+Cabot Center,Aidekman Arts Center,656,538,467,32,30,classroom,classroom,direction_mismatch_gt50m
+Cabot Center,Tsungming Tu Complex (TTC),622,570,453,32,35,classroom,classroom,triangle_violation_gt25m
+Cabot Center,Barnum Hall,59,98,73,32,20,classroom,classroom,shorter_than_straight_line;direction_mismatch_gt50m
+Cabot Center,Braker Hall,335,294,284,30,24,classroom,classroom,triangle_violation_gt25m
+Cabot Center,Bromfield-Pearson,679,537,500,32,13,classroom,classroom,triangle_violation_gt25m
+Cabot Center,East Hall,252,224,229,30,12,classroom,classroom,direction_mismatch_gt50m
+Cabot Center,Eaton Hall,284,288,263,32,24,classroom,classroom,triangle_violation_gt25m
+Cabot Center,Eliot-Pearson,973,830,631,32,19,classroom,classroom,triangle_violation_gt25m
+Cabot Center,Goddard Hall,18,55,29,32,26,classroom,classroom,shorter_than_straight_line;direction_mismatch_gt50m
+Cabot Center,Granoff Music Center,579,471,453,32,20,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Cabot Center,Halligan Hall,680,614,430,32,25,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Cabot Center,Jackson Gym,662,537,399,32,26,classroom,classroom,direction_mismatch_gt50m
+Cabot Center,Joyce Cummings Center (JCC),576,532,409,32,31,classroom,classroom,triangle_violation_gt25m
+Cabot Center,Lane Hall,220,217,187,30,16,classroom,classroom,
+Cabot Center,Lincoln Filene Hall,334,296,312,30,26,classroom,classroom,triangle_violation_gt25m
+Cabot Center,Miner Hall,357,343,338,32,17,classroom,classroom,triangle_violation_gt25m
+Cabot Center,Mugar Hall,116,128,56,32,18,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Cabot Center,Olin Center,49,84,49,30,29,classroom,classroom,
+Cabot Center,Paige Hall,357,343,339,32,17,classroom,classroom,triangle_violation_gt25m
+Cabot Center,Pearson Chemical Laboratory,412,356,348,32,18,classroom,classroom,direction_mismatch_gt50m
+Cabot Center,Science and Technology Center,1149,954,839,32,25,classroom,classroom,triangle_violation_gt25m
+Cabot Center,Tisch Library,413,388,288,32,32,classroom,classroom,triangle_violation_gt25m
+Cabot Center,Dana Laboratory,21,60,53,32,21,classroom,secondary,shorter_than_straight_line
+Cabot Center,Michael Laboratory,478,410,363,32,20,classroom,secondary,direction_mismatch_gt50m
+Cabot Center,Bray Laboratory,605,561,541,32,30,classroom,secondary,triangle_violation_gt25m
+Cabot Center,Psychology Building,613,554,481,32,10,classroom,secondary,triangle_violation_gt25m
+Cabot Center,Packard Hall,209,232,177,32,18,classroom,secondary,triangle_violation_gt25m
+Cabot Center,Dowling Hall,546,494,271,30,35,classroom,secondary,
+Cabot Center,Balch Arena Theater,673,548,426,32,30,classroom,secondary,direction_mismatch_gt50m
+Cabot Center,Tisch Sports and Fitness Center,831,749,503,32,50,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+East Hall,26 Winthrop Street,497,419,465,14,34,classroom,classroom,
+East Hall,CLIC (574 Boston Ave),669,558,584,14,39,classroom,classroom,triangle_violation_gt25m
+East Hall,Aidekman Arts Center,516,438,402,14,30,classroom,classroom,triangle_violation_gt25m
+East Hall,Tsungming Tu Complex (TTC),426,374,256,14,35,classroom,classroom,triangle_violation_gt25m
+East Hall,Barnum Hall,235,248,162,14,20,classroom,classroom,
+East Hall,Braker Hall,44,59,58,14,24,classroom,classroom,shorter_than_straight_line
+East Hall,Bromfield-Pearson,446,375,309,14,13,classroom,classroom,triangle_violation_gt25m
+East Hall,Cabot Center,304,270,229,14,19,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+East Hall,Eaton Hall,133,132,93,14,24,classroom,classroom,
+East Hall,Eliot-Pearson,777,635,460,14,19,classroom,classroom,triangle_violation_gt25m
+East Hall,Goddard Hall,304,273,235,14,26,classroom,classroom,triangle_violation_gt25m
+East Hall,Granoff Music Center,405,350,345,14,20,classroom,classroom,triangle_violation_gt25m
+East Hall,Halligan Hall,484,418,216,14,25,classroom,classroom,triangle_violation_gt25m
+East Hall,Jackson Gym,647,535,345,14,26,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+East Hall,Joyce Cummings Center (JCC),380,337,182,14,31,classroom,classroom,triangle_violation_gt25m
+East Hall,Lane Hall,217,191,190,14,16,classroom,classroom,
+East Hall,Lincoln Filene Hall,103,106,90,14,26,classroom,classroom,triangle_violation_gt25m
+East Hall,Miner Hall,161,148,144,14,17,classroom,classroom,triangle_violation_gt25m
+East Hall,Mugar Hall,402,346,283,14,18,classroom,classroom,triangle_violation_gt25m
+East Hall,Olin Center,226,219,217,14,29,classroom,classroom,triangle_violation_gt25m
+East Hall,Paige Hall,161,148,129,14,17,classroom,classroom,triangle_violation_gt25m
+East Hall,Pearson Chemical Laboratory,426,378,339,14,18,classroom,classroom,direction_mismatch_gt50m
+East Hall,Science and Technology Center,953,756,645,14,25,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+East Hall,Tisch Library,217,192,159,14,32,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+East Hall,Dana Laboratory,238,218,177,14,21,classroom,secondary,
+East Hall,Michael Laboratory,497,428,367,14,18,classroom,secondary,direction_mismatch_gt50m
+East Hall,Bray Laboratory,409,366,334,14,30,classroom,secondary,triangle_violation_gt25m
+East Hall,Psychology Building,417,358,265,14,10,classroom,secondary,triangle_violation_gt25m
+East Hall,Packard Hall,59,73,60,14,15,classroom,secondary,
+East Hall,Dowling Hall,514,432,102,14,35,classroom,secondary,large_detour;triangle_violation_gt25m
+East Hall,Balch Arena Theater,638,532,356,14,30,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+East Hall,Tisch Sports and Fitness Center,635,554,303,14,50,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Eaton Hall,26 Winthrop Street,613,531,534,24,34,classroom,classroom,
+Eaton Hall,CLIC (574 Boston Ave),582,499,515,24,39,classroom,classroom,triangle_violation_gt25m
+Eaton Hall,Aidekman Arts Center,428,379,310,24,30,classroom,classroom,
+Eaton Hall,Tsungming Tu Complex (TTC),338,326,191,24,35,classroom,classroom,
+Eaton Hall,Barnum Hall,225,222,189,24,20,classroom,classroom,
+Eaton Hall,Braker Hall,90,107,78,24,24,classroom,classroom,
+Eaton Hall,Bromfield-Pearson,358,326,239,24,13,classroom,classroom,
+Eaton Hall,Cabot Center,289,262,263,24,19,classroom,classroom,
+Eaton Hall,East Hall,104,111,93,24,12,classroom,classroom,
+Eaton Hall,Eliot-Pearson,690,576,524,24,19,classroom,classroom,
+Eaton Hall,Goddard Hall,302,308,259,24,26,classroom,classroom,triangle_violation_gt25m
+Eaton Hall,Granoff Music Center,317,291,252,24,20,classroom,classroom,
+Eaton Hall,Halligan Hall,396,359,261,24,25,classroom,classroom,direction_mismatch_gt50m
+Eaton Hall,Jackson Gym,559,476,256,24,26,classroom,classroom,direction_mismatch_gt50m
+Eaton Hall,Joyce Cummings Center (JCC),292,278,208,24,31,classroom,classroom,
+Eaton Hall,Lane Hall,352,323,276,24,16,classroom,classroom,triangle_violation_gt25m
+Eaton Hall,Lincoln Filene Hall,86,102,82,24,26,classroom,classroom,
+Eaton Hall,Miner Hall,73,89,75,24,17,classroom,classroom,
+Eaton Hall,Mugar Hall,400,381,309,24,18,classroom,classroom,triangle_violation_gt25m
+Eaton Hall,Olin Center,265,253,267,24,29,classroom,classroom,
+Eaton Hall,Paige Hall,74,89,84,24,17,classroom,classroom,
+Eaton Hall,Pearson Chemical Laboratory,366,340,260,24,18,classroom,classroom,
+Eaton Hall,Science and Technology Center,865,698,579,24,25,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Eaton Hall,Tisch Library,129,134,67,24,32,classroom,classroom,
+Eaton Hall,Dana Laboratory,224,210,211,24,21,classroom,secondary,
+Eaton Hall,Michael Laboratory,437,390,291,24,18,classroom,secondary,
+Eaton Hall,Bray Laboratory,321,307,278,24,30,classroom,secondary,
+Eaton Hall,Psychology Building,329,299,221,24,10,classroom,secondary,
+Eaton Hall,Packard Hall,155,153,137,24,15,classroom,secondary,
+Eaton Hall,Dowling Hall,426,374,191,24,35,classroom,secondary,
+Eaton Hall,Balch Arena Theater,550,473,265,24,30,classroom,secondary,direction_mismatch_gt50m
+Eaton Hall,Tisch Sports and Fitness Center,547,495,357,24,50,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Eliot-Pearson,26 Winthrop Street,1018,895,695,19,34,classroom,classroom,
+Eliot-Pearson,CLIC (574 Boston Ave),900,720,748,19,39,classroom,classroom,triangle_violation_gt25m
+Eliot-Pearson,Aidekman Arts Center,968,794,808,19,30,classroom,classroom,triangle_violation_gt25m
+Eliot-Pearson,Tsungming Tu Complex (TTC),657,563,535,19,35,classroom,classroom,
+Eliot-Pearson,Barnum Hall,915,809,592,19,20,classroom,classroom,
+Eliot-Pearson,Braker Hall,698,624,447,19,24,classroom,classroom,
+Eliot-Pearson,Bromfield-Pearson,677,563,574,19,13,classroom,classroom,
+Eliot-Pearson,Cabot Center,979,849,631,19,19,classroom,classroom,triangle_violation_gt25m
+Eliot-Pearson,East Hall,756,668,460,19,12,classroom,classroom,
+Eliot-Pearson,Eaton Hall,690,621,524,19,24,classroom,classroom,
+Eliot-Pearson,Goddard Hall,991,895,652,19,26,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Eliot-Pearson,Granoff Music Center,819,680,725,19,20,classroom,classroom,
+Eliot-Pearson,Halligan Hall,416,342,269,19,25,classroom,classroom,direction_mismatch_gt50m
+Eliot-Pearson,Jackson Gym,1099,891,768,19,26,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Eliot-Pearson,Joyce Cummings Center (JCC),426,364,334,19,31,classroom,classroom,
+Eliot-Pearson,Lane Hall,1042,847,459,19,16,classroom,classroom,triangle_violation_gt25m
+Eliot-Pearson,Lincoln Filene Hall,675,606,447,19,26,classroom,classroom,
+Eliot-Pearson,Miner Hall,616,545,509,19,17,classroom,classroom,
+Eliot-Pearson,Mugar Hall,1198,1003,685,19,18,classroom,classroom,triangle_violation_gt25m
+Eliot-Pearson,Olin Center,954,840,592,19,29,classroom,classroom,
+Eliot-Pearson,Paige Hall,616,545,476,19,17,classroom,classroom,
+Eliot-Pearson,Pearson Chemical Laboratory,1007,832,784,19,15,classroom,classroom,triangle_violation_gt25m
+Eliot-Pearson,Science and Technology Center,956,770,775,19,25,classroom,classroom,
+Eliot-Pearson,Tisch Library,718,638,585,19,32,classroom,classroom,
+Eliot-Pearson,Dana Laboratory,913,797,594,19,21,classroom,secondary,
+Eliot-Pearson,Michael Laboratory,1064,869,815,19,18,classroom,secondary,
+Eliot-Pearson,Bray Laboratory,640,528,532,19,30,classroom,secondary,
+Eliot-Pearson,Psychology Building,566,460,478,19,10,classroom,secondary,
+Eliot-Pearson,Packard Hall,844,740,479,19,15,classroom,secondary,triangle_violation_gt25m
+Eliot-Pearson,Dowling Hall,676,561,371,19,35,classroom,secondary,
+Eliot-Pearson,Balch Arena Theater,1090,888,766,19,30,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Eliot-Pearson,Tisch Sports and Fitness Center,566,477,174,19,50,classroom,secondary,large_detour;direction_mismatch_gt50m;triangle_violation_gt25m
+Goddard Hall,26 Winthrop Street,457,390,321,26,34,classroom,classroom,triangle_violation_gt25m
+Goddard Hall,CLIC (574 Boston Ave),897,714,763,26,39,classroom,classroom,triangle_violation_gt25m
+Goddard Hall,Aidekman Arts Center,638,526,445,26,30,classroom,classroom,
+Goddard Hall,Tsungming Tu Complex (TTC),683,557,448,26,35,classroom,classroom,triangle_violation_gt25m
+Goddard Hall,Barnum Hall,76,116,74,26,20,classroom,classroom,
+Goddard Hall,Braker Hall,338,298,288,26,24,classroom,classroom,triangle_violation_gt25m
+Goddard Hall,Bromfield-Pearson,661,526,492,26,13,classroom,classroom,triangle_violation_gt25m
+Goddard Hall,Cabot Center,77,96,29,26,19,classroom,classroom,direction_mismatch_gt50m
+Goddard Hall,East Hall,282,292,235,26,12,classroom,classroom,triangle_violation_gt25m
+Goddard Hall,Eaton Hall,302,306,259,26,24,classroom,classroom,triangle_violation_gt25m
+Goddard Hall,Eliot-Pearson,1146,890,652,26,19,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Goddard Hall,Granoff Music Center,529,441,436,26,20,classroom,classroom,
+Goddard Hall,Halligan Hall,698,632,443,26,25,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Goddard Hall,Jackson Gym,644,525,377,26,26,classroom,classroom,direction_mismatch_gt50m
+Goddard Hall,Joyce Cummings Center (JCC),594,550,417,26,31,classroom,classroom,triangle_violation_gt25m
+Goddard Hall,Lane Hall,249,240,213,26,16,classroom,classroom,
+Goddard Hall,Lincoln Filene Hall,344,341,315,26,26,classroom,classroom,triangle_violation_gt25m
+Goddard Hall,Miner Hall,375,361,334,26,17,classroom,classroom,triangle_violation_gt25m
+Goddard Hall,Mugar Hall,49,69,50,22,18,classroom,classroom,
+Goddard Hall,Olin Center,78,106,78,26,29,classroom,classroom,
+Goddard Hall,Paige Hall,375,361,338,26,17,classroom,classroom,triangle_violation_gt25m
+Goddard Hall,Pearson Chemical Laboratory,394,342,323,26,18,classroom,classroom,
+Goddard Hall,Science and Technology Center,1180,913,830,26,25,classroom,classroom,triangle_violation_gt25m
+Goddard Hall,Tisch Library,431,406,278,26,32,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Goddard Hall,Dana Laboratory,38,74,60,26,22,classroom,secondary,shorter_than_straight_line
+Goddard Hall,Michael Laboratory,465,392,337,26,18,classroom,secondary,
+Goddard Hall,Bray Laboratory,623,579,537,26,30,classroom,secondary,triangle_violation_gt25m
+Goddard Hall,Psychology Building,630,572,479,26,10,classroom,secondary,triangle_violation_gt25m
+Goddard Hall,Packard Hall,219,208,187,26,18,classroom,secondary,triangle_violation_gt25m
+Goddard Hall,Dowling Hall,575,517,287,26,35,classroom,secondary,
+Goddard Hall,Balch Arena Theater,655,536,405,26,30,classroom,secondary,direction_mismatch_gt50m
+Goddard Hall,Tisch Sports and Fitness Center,849,767,519,26,50,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Granoff Music Center,26 Winthrop Street,1017,880,750,20,34,classroom,classroom,triangle_violation_gt25m
+Granoff Music Center,CLIC (574 Boston Ave),495,424,372,20,39,classroom,classroom,
+Granoff Music Center,Aidekman Arts Center,93,102,93,18,30,classroom,classroom,
+Granoff Music Center,Tsungming Tu Complex (TTC),282,268,203,20,35,classroom,classroom,
+Granoff Music Center,Barnum Hall,497,473,390,20,20,classroom,classroom,
+Granoff Music Center,Braker Hall,326,337,315,20,24,classroom,classroom,
+Granoff Music Center,Bromfield-Pearson,259,236,191,20,13,classroom,classroom,
+Granoff Music Center,Cabot Center,638,586,453,20,19,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Granoff Music Center,East Hall,384,382,345,20,12,classroom,classroom,
+Granoff Music Center,Eaton Hall,317,335,252,20,24,classroom,classroom,
+Granoff Music Center,Eliot-Pearson,819,674,725,20,19,classroom,classroom,
+Granoff Music Center,Goddard Hall,561,528,436,20,26,classroom,classroom,
+Granoff Music Center,Halligan Hall,526,457,457,20,25,classroom,classroom,direction_mismatch_gt50m
+Granoff Music Center,Jackson Gym,223,200,101,18,26,classroom,classroom,direction_mismatch_gt50m
+Granoff Music Center,Joyce Cummings Center (JCC),421,376,392,20,31,classroom,classroom,
+Granoff Music Center,Lane Hall,623,564,523,20,16,classroom,classroom,triangle_violation_gt25m
+Granoff Music Center,Lincoln Filene Hall,302,320,298,20,26,classroom,classroom,
+Granoff Music Center,Miner Hall,249,273,225,20,21,classroom,classroom,direction_mismatch_gt50m
+Granoff Music Center,Mugar Hall,581,536,479,20,18,classroom,classroom,
+Granoff Music Center,Olin Center,639,597,478,20,29,classroom,classroom,triangle_violation_gt25m
+Granoff Music Center,Paige Hall,333,325,258,20,17,classroom,classroom,triangle_violation_gt25m
+Granoff Music Center,Pearson Chemical Laboratory,188,181,176,20,15,classroom,classroom,
+Granoff Music Center,Science and Technology Center,779,623,443,20,25,classroom,classroom,
+Granoff Music Center,Tisch Library,253,281,189,20,32,classroom,classroom,direction_mismatch_gt50m
+Granoff Music Center,Dana Laboratory,567,525,413,20,22,classroom,secondary,triangle_violation_gt25m
+Granoff Music Center,Michael Laboratory,245,219,196,20,18,classroom,secondary,
+Granoff Music Center,Bray Laboratory,328,303,261,20,30,classroom,secondary,
+Granoff Music Center,Psychology Building,392,341,270,20,10,classroom,secondary,
+Granoff Music Center,Packard Hall,472,453,384,20,15,classroom,secondary,triangle_violation_gt25m
+Granoff Music Center,Dowling Hall,556,471,439,20,35,classroom,secondary,
+Granoff Music Center,Balch Arena Theater,215,196,72,18,30,classroom,secondary,large_detour;direction_mismatch_gt50m
+Granoff Music Center,Tisch Sports and Fitness Center,676,593,551,20,50,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Halligan Hall,26 Winthrop Street,977,864,598,42,34,classroom,classroom,
+Halligan Hall,CLIC (574 Boston Ave),662,569,549,42,39,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Halligan Hall,Aidekman Arts Center,729,633,539,42,30,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Halligan Hall,Tsungming Tu Complex (TTC),418,402,277,42,35,classroom,classroom,direction_mismatch_gt50m
+Halligan Hall,Barnum Hall,676,648,372,42,20,classroom,classroom,direction_mismatch_gt50m
+Halligan Hall,Braker Hall,460,463,186,42,24,classroom,classroom,direction_mismatch_gt50m
+Halligan Hall,Bromfield-Pearson,438,402,324,42,13,classroom,classroom,direction_mismatch_gt50m
+Halligan Hall,Cabot Center,740,688,430,42,19,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Halligan Hall,East Hall,517,508,216,42,12,classroom,classroom,
+Halligan Hall,Eaton Hall,451,460,261,42,24,classroom,classroom,direction_mismatch_gt50m
+Halligan Hall,Eliot-Pearson,470,397,269,42,19,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Halligan Hall,Goddard Hall,752,734,443,42,26,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Halligan Hall,Granoff Music Center,580,519,457,42,20,classroom,classroom,direction_mismatch_gt50m
+Halligan Hall,Jackson Gym,860,731,499,42,26,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Halligan Hall,Joyce Cummings Center (JCC),167,189,66,42,31,classroom,classroom,large_detour;direction_mismatch_gt50m
+Halligan Hall,Lane Hall,784,672,309,42,16,classroom,classroom,large_detour;direction_mismatch_gt50m;triangle_violation_gt25m
+Halligan Hall,Lincoln Filene Hall,436,446,181,42,26,classroom,classroom,direction_mismatch_gt50m
+Halligan Hall,Miner Hall,377,384,240,42,17,classroom,classroom,direction_mismatch_gt50m
+Halligan Hall,Mugar Hall,959,839,486,42,18,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Halligan Hall,Olin Center,715,679,404,42,29,classroom,classroom,direction_mismatch_gt50m
+Halligan Hall,Paige Hall,377,384,206,42,17,classroom,classroom,direction_mismatch_gt50m
+Halligan Hall,Pearson Chemical Laboratory,768,671,518,42,15,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Halligan Hall,Science and Technology Center,717,603,593,42,25,classroom,classroom,direction_mismatch_gt50m
+Halligan Hall,Tisch Library,479,477,318,42,32,classroom,classroom,direction_mismatch_gt50m
+Halligan Hall,Dana Laboratory,674,636,382,42,21,classroom,secondary,direction_mismatch_gt50m
+Halligan Hall,Michael Laboratory,825,709,549,42,18,classroom,secondary,direction_mismatch_gt50m
+Halligan Hall,Bray Laboratory,401,377,300,42,30,classroom,secondary,direction_mismatch_gt50m
+Halligan Hall,Psychology Building,327,309,232,42,10,classroom,secondary,direction_mismatch_gt50m
+Halligan Hall,Packard Hall,606,579,255,42,15,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Halligan Hall,Dowling Hall,418,385,164,42,35,classroom,secondary,large_detour;direction_mismatch_gt50m
+Halligan Hall,Balch Arena Theater,851,727,497,42,30,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Halligan Hall,Tisch Sports and Fitness Center,96,145,97,42,50,classroom,secondary,direction_mismatch_gt50m
+Jackson Gym,26 Winthrop Street,926,816,698,33,34,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Jackson Gym,CLIC (574 Boston Ave),587,498,472,33,39,classroom,classroom,direction_mismatch_gt50m
+Jackson Gym,Aidekman Arts Center,185,179,68,33,30,classroom,classroom,large_detour;direction_mismatch_gt50m
+Jackson Gym,Tsungming Tu Complex (TTC),373,342,278,33,35,classroom,classroom,direction_mismatch_gt50m
+Jackson Gym,Barnum Hall,438,431,345,33,20,classroom,classroom,direction_mismatch_gt50m
+Jackson Gym,Braker Hall,381,385,331,33,24,classroom,classroom,direction_mismatch_gt50m
+Jackson Gym,Bromfield-Pearson,351,310,280,33,13,classroom,classroom,direction_mismatch_gt50m
+Jackson Gym,Cabot Center,546,522,399,33,19,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Jackson Gym,East Hall,443,431,345,33,12,classroom,classroom,direction_mismatch_gt50m
+Jackson Gym,Eaton Hall,441,440,256,33,24,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Jackson Gym,Eliot-Pearson,911,748,768,33,19,classroom,classroom,direction_mismatch_gt50m
+Jackson Gym,Goddard Hall,469,463,377,33,26,classroom,classroom,direction_mismatch_gt50m
+Jackson Gym,Granoff Music Center,92,104,101,33,20,classroom,classroom,direction_mismatch_gt50m
+Jackson Gym,Halligan Hall,618,532,499,33,25,classroom,classroom,direction_mismatch_gt50m
+Jackson Gym,Joyce Cummings Center (JCC),513,460,436,33,31,classroom,classroom,direction_mismatch_gt50m
+Jackson Gym,Lane Hall,691,644,502,33,16,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Jackson Gym,Lincoln Filene Hall,357,367,323,33,26,classroom,classroom,direction_mismatch_gt50m
+Jackson Gym,Miner Hall,304,321,259,33,21,classroom,classroom,direction_mismatch_gt50m
+Jackson Gym,Mugar Hall,521,499,415,33,18,classroom,classroom,direction_mismatch_gt50m
+Jackson Gym,Olin Center,547,533,432,33,29,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Jackson Gym,Paige Hall,424,399,292,33,17,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Jackson Gym,Pearson Chemical Laboratory,97,117,77,33,15,classroom,classroom,direction_mismatch_gt50m
+Jackson Gym,Science and Technology Center,870,697,543,33,25,classroom,classroom,direction_mismatch_gt50m
+Jackson Gym,Tisch Library,308,329,189,33,32,classroom,classroom,direction_mismatch_gt50m
+Jackson Gym,Dana Laboratory,476,472,367,33,21,classroom,secondary,direction_mismatch_gt50m
+Jackson Gym,Michael Laboratory,153,155,95,33,18,classroom,secondary,direction_mismatch_gt50m
+Jackson Gym,Bray Laboratory,420,377,350,33,30,classroom,secondary,direction_mismatch_gt50m
+Jackson Gym,Psychology Building,484,416,345,33,10,classroom,secondary,direction_mismatch_gt50m
+Jackson Gym,Packard Hall,494,473,370,33,15,classroom,secondary,direction_mismatch_gt50m
+Jackson Gym,Dowling Hall,622,538,446,33,35,classroom,secondary,direction_mismatch_gt50m
+Jackson Gym,Balch Arena Theater,308,273,34,33,30,classroom,secondary,
+Jackson Gym,Tisch Sports and Fitness Center,743,659,595,33,50,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Joyce Cummings Center (JCC),26 Winthrop Street,829,704,607,31,34,classroom,classroom,
+Joyce Cummings Center (JCC),CLIC (574 Boston Ave),503,431,498,31,39,classroom,classroom,triangle_violation_gt25m
+Joyce Cummings Center (JCC),Aidekman Arts Center,570,496,474,31,30,classroom,classroom,triangle_violation_gt25m
+Joyce Cummings Center (JCC),Tsungming Tu Complex (TTC),259,264,212,31,35,classroom,classroom,
+Joyce Cummings Center (JCC),Barnum Hall,517,510,344,31,20,classroom,classroom,
+Joyce Cummings Center (JCC),Braker Hall,301,325,139,31,24,classroom,classroom,
+Joyce Cummings Center (JCC),Bromfield-Pearson,279,264,261,31,13,classroom,classroom,
+Joyce Cummings Center (JCC),Cabot Center,581,551,409,31,19,classroom,classroom,triangle_violation_gt25m
+Joyce Cummings Center (JCC),East Hall,358,370,182,31,12,classroom,classroom,
+Joyce Cummings Center (JCC),Eaton Hall,292,322,208,31,24,classroom,classroom,
+Joyce Cummings Center (JCC),Eliot-Pearson,426,353,334,31,19,classroom,classroom,
+Joyce Cummings Center (JCC),Goddard Hall,594,596,417,31,26,classroom,classroom,triangle_violation_gt25m
+Joyce Cummings Center (JCC),Granoff Music Center,421,381,392,31,20,classroom,classroom,
+Joyce Cummings Center (JCC),Halligan Hall,113,122,66,31,25,classroom,classroom,direction_mismatch_gt50m
+Joyce Cummings Center (JCC),Jackson Gym,701,593,436,31,26,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Joyce Cummings Center (JCC),Lane Hall,616,527,315,31,16,classroom,classroom,triangle_violation_gt25m
+Joyce Cummings Center (JCC),Lincoln Filene Hall,277,308,126,31,26,classroom,classroom,
+Joyce Cummings Center (JCC),Miner Hall,219,246,177,31,17,classroom,classroom,
+Joyce Cummings Center (JCC),Mugar Hall,800,701,463,31,18,classroom,classroom,triangle_violation_gt25m
+Joyce Cummings Center (JCC),Olin Center,556,541,390,31,29,classroom,classroom,
+Joyce Cummings Center (JCC),Paige Hall,218,246,144,31,17,classroom,classroom,
+Joyce Cummings Center (JCC),Pearson Chemical Laboratory,609,534,459,31,15,classroom,classroom,triangle_violation_gt25m
+Joyce Cummings Center (JCC),Science and Technology Center,673,558,546,31,25,classroom,classroom,
+Joyce Cummings Center (JCC),Tisch Library,320,339,259,31,32,classroom,classroom,
+Joyce Cummings Center (JCC),Dana Laboratory,515,498,358,31,21,classroom,secondary,
+Joyce Cummings Center (JCC),Michael Laboratory,666,571,490,31,18,classroom,secondary,
+Joyce Cummings Center (JCC),Bray Laboratory,242,239,243,31,30,classroom,secondary,
+Joyce Cummings Center (JCC),Psychology Building,195,191,172,31,10,classroom,secondary,
+Joyce Cummings Center (JCC),Packard Hall,447,441,232,31,15,classroom,secondary,triangle_violation_gt25m
+Joyce Cummings Center (JCC),Dowling Hall,250,241,165,31,35,classroom,secondary,
+Joyce Cummings Center (JCC),Balch Arena Theater,692,589,433,31,30,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Joyce Cummings Center (JCC),Tisch Sports and Fitness Center,264,257,160,31,50,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Lane Hall,26 Winthrop Street,312,284,293,16,34,classroom,classroom,
+Lane Hall,CLIC (574 Boston Ave),1003,807,771,16,39,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Lane Hall,Aidekman Arts Center,733,619,566,16,30,classroom,classroom,triangle_violation_gt25m
+Lane Hall,Tsungming Tu Complex (TTC),760,633,445,16,35,classroom,classroom,triangle_violation_gt25m
+Lane Hall,Barnum Hall,290,299,180,16,20,classroom,classroom,triangle_violation_gt25m
+Lane Hall,Braker Hall,261,240,243,16,24,classroom,classroom,
+Lane Hall,Bromfield-Pearson,780,633,499,16,13,classroom,classroom,triangle_violation_gt25m
+Lane Hall,Cabot Center,232,232,187,16,19,classroom,classroom,
+Lane Hall,East Hall,263,250,190,16,12,classroom,classroom,triangle_violation_gt25m
+Lane Hall,Eaton Hall,352,327,276,16,24,classroom,classroom,triangle_violation_gt25m
+Lane Hall,Eliot-Pearson,1042,816,459,16,19,classroom,classroom,triangle_violation_gt25m
+Lane Hall,Goddard Hall,249,250,213,16,26,classroom,classroom,
+Lane Hall,Granoff Music Center,623,530,523,16,20,classroom,classroom,triangle_violation_gt25m
+Lane Hall,Halligan Hall,729,585,309,16,25,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Lane Hall,Jackson Gym,865,730,502,16,26,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Lane Hall,Joyce Cummings Center (JCC),616,507,315,16,31,classroom,classroom,triangle_violation_gt25m
+Lane Hall,Lincoln Filene Hall,320,286,274,16,26,classroom,classroom,triangle_violation_gt25m
+Lane Hall,Miner Hall,379,328,334,16,17,classroom,classroom,triangle_violation_gt25m
+Lane Hall,Mugar Hall,347,323,234,16,18,classroom,classroom,triangle_violation_gt25m
+Lane Hall,Olin Center,171,196,140,16,29,classroom,classroom,
+Lane Hall,Paige Hall,379,329,317,16,17,classroom,classroom,triangle_violation_gt25m
+Lane Hall,Pearson Chemical Laboratory,643,557,473,16,18,classroom,classroom,triangle_violation_gt25m
+Lane Hall,Science and Technology Center,1177,946,831,16,25,classroom,classroom,triangle_violation_gt25m
+Lane Hall,Tisch Library,434,373,334,16,32,classroom,classroom,triangle_violation_gt25m
+Lane Hall,Dana Laboratory,212,226,169,16,22,classroom,secondary,
+Lane Hall,Michael Laboratory,687,597,497,16,18,classroom,secondary,triangle_violation_gt25m
+Lane Hall,Bray Laboratory,743,615,517,16,30,classroom,secondary,triangle_violation_gt25m
+Lane Hall,Psychology Building,696,567,445,16,10,classroom,secondary,triangle_violation_gt25m
+Lane Hall,Packard Hall,168,186,140,16,18,classroom,secondary,
+Lane Hall,Dowling Hall,366,331,150,16,35,classroom,secondary,
+Lane Hall,Balch Arena Theater,876,741,521,16,30,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Lane Hall,Tisch Sports and Fitness Center,880,720,356,16,50,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Lincoln Filene Hall,26 Winthrop Street,600,509,555,26,34,classroom,classroom,triangle_violation_gt25m
+Lincoln Filene Hall,CLIC (574 Boston Ave),567,490,497,26,39,classroom,classroom,triangle_violation_gt25m
+Lincoln Filene Hall,Aidekman Arts Center,413,370,370,26,30,classroom,classroom,
+Lincoln Filene Hall,Tsungming Tu Complex (TTC),323,316,172,26,35,classroom,classroom,
+Lincoln Filene Hall,Barnum Hall,268,261,241,26,20,classroom,classroom,
+Lincoln Filene Hall,Braker Hall,24,55,32,26,24,classroom,classroom,
+Lincoln Filene Hall,Bromfield-Pearson,343,316,226,26,13,classroom,classroom,
+Lincoln Filene Hall,Cabot Center,331,302,312,26,19,classroom,classroom,
+Lincoln Filene Hall,East Hall,81,100,90,26,12,classroom,classroom,
+Lincoln Filene Hall,Eaton Hall,86,107,82,26,24,classroom,classroom,
+Lincoln Filene Hall,Eliot-Pearson,675,566,447,26,19,classroom,classroom,
+Lincoln Filene Hall,Goddard Hall,344,347,315,26,26,classroom,classroom,
+Lincoln Filene Hall,Granoff Music Center,302,282,298,26,20,classroom,classroom,
+Lincoln Filene Hall,Halligan Hall,382,350,181,26,25,classroom,classroom,direction_mismatch_gt50m
+Lincoln Filene Hall,Jackson Gym,544,467,323,26,26,classroom,classroom,direction_mismatch_gt50m
+Lincoln Filene Hall,Joyce Cummings Center (JCC),277,268,126,26,31,classroom,classroom,
+Lincoln Filene Hall,Lane Hall,320,281,274,26,16,classroom,classroom,triangle_violation_gt25m
+Lincoln Filene Hall,Miner Hall,58,79,74,26,17,classroom,classroom,shorter_than_straight_line
+Lincoln Filene Hall,Mugar Hall,442,420,364,26,18,classroom,classroom,triangle_violation_gt25m
+Lincoln Filene Hall,Olin Center,307,292,305,26,29,classroom,classroom,
+Lincoln Filene Hall,Paige Hall,59,80,46,26,17,classroom,classroom,
+Lincoln Filene Hall,Pearson Chemical Laboratory,408,379,337,26,18,classroom,classroom,triangle_violation_gt25m
+Lincoln Filene Hall,Science and Technology Center,850,688,557,26,25,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Lincoln Filene Hall,Tisch Library,114,124,138,26,32,classroom,classroom,shorter_than_straight_line
+Lincoln Filene Hall,Dana Laboratory,290,269,259,26,21,classroom,secondary,triangle_violation_gt25m
+Lincoln Filene Hall,Michael Laboratory,479,429,368,26,18,classroom,secondary,triangle_violation_gt25m
+Lincoln Filene Hall,Bray Laboratory,306,297,244,26,30,classroom,secondary,
+Lincoln Filene Hall,Psychology Building,314,290,175,26,10,classroom,secondary,
+Lincoln Filene Hall,Packard Hall,147,154,149,26,15,classroom,secondary,
+Lincoln Filene Hall,Dowling Hall,411,364,150,26,35,classroom,secondary,large_detour
+Lincoln Filene Hall,Balch Arena Theater,535,463,326,26,30,classroom,secondary,direction_mismatch_gt50m
+Lincoln Filene Hall,Tisch Sports and Fitness Center,532,485,277,26,50,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Miner Hall,26 Winthrop Street,686,597,603,17,34,classroom,classroom,triangle_violation_gt25m
+Miner Hall,CLIC (574 Boston Ave),508,435,444,17,39,classroom,classroom,triangle_violation_gt25m
+Miner Hall,Aidekman Arts Center,401,363,300,17,30,classroom,classroom,
+Miner Hall,Tsungming Tu Complex (TTC),265,261,117,17,35,classroom,classroom,
+Miner Hall,Barnum Hall,299,288,264,17,20,classroom,classroom,
+Miner Hall,Braker Hall,82,104,96,17,24,classroom,classroom,shorter_than_straight_line
+Miner Hall,Bromfield-Pearson,285,261,168,17,13,classroom,classroom,
+Miner Hall,Cabot Center,362,329,338,17,19,classroom,classroom,
+Miner Hall,East Hall,140,148,144,17,12,classroom,classroom,
+Miner Hall,Eaton Hall,73,101,75,17,24,classroom,classroom,
+Miner Hall,Eliot-Pearson,616,511,509,17,19,classroom,classroom,
+Miner Hall,Goddard Hall,375,375,334,17,26,classroom,classroom,triangle_violation_gt25m
+Miner Hall,Granoff Music Center,333,298,225,17,20,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Miner Hall,Halligan Hall,323,295,240,17,25,classroom,classroom,direction_mismatch_gt50m
+Miner Hall,Jackson Gym,531,461,259,17,26,classroom,classroom,direction_mismatch_gt50m
+Miner Hall,Joyce Cummings Center (JCC),219,213,177,17,31,classroom,classroom,
+Miner Hall,Lane Hall,379,330,334,17,16,classroom,classroom,triangle_violation_gt25m
+Miner Hall,Lincoln Filene Hall,58,86,74,17,26,classroom,classroom,shorter_than_straight_line
+Miner Hall,Mugar Hall,473,448,383,17,18,classroom,classroom,triangle_violation_gt25m
+Miner Hall,Olin Center,338,320,340,17,29,classroom,classroom,
+Miner Hall,Paige Hall,0,25,34,17,17,classroom,classroom,zero_length;shorter_than_straight_line
+Miner Hall,Pearson Chemical Laboratory,439,407,284,17,18,classroom,classroom,triangle_violation_gt25m
+Miner Hall,Science and Technology Center,792,633,507,17,25,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Miner Hall,Tisch Library,102,118,90,17,32,classroom,classroom,direction_mismatch_gt50m
+Miner Hall,Dana Laboratory,297,277,286,17,21,classroom,secondary,
+Miner Hall,Michael Laboratory,510,457,315,17,18,classroom,secondary,triangle_violation_gt25m
+Miner Hall,Bray Laboratory,248,242,203,17,30,classroom,secondary,
+Miner Hall,Psychology Building,255,235,147,17,10,classroom,secondary,
+Miner Hall,Packard Hall,228,219,199,17,15,classroom,secondary,triangle_violation_gt25m
+Miner Hall,Dowling Hall,353,309,222,17,35,classroom,secondary,
+Miner Hall,Balch Arena Theater,523,457,257,17,30,classroom,secondary,direction_mismatch_gt50m
+Miner Hall,Tisch Sports and Fitness Center,474,430,336,17,50,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Mugar Hall,26 Winthrop Street,441,405,289,18,34,classroom,classroom,
+Mugar Hall,CLIC (574 Boston Ave),949,761,811,18,39,classroom,classroom,
+Mugar Hall,Aidekman Arts Center,707,581,482,18,30,classroom,classroom,
+Mugar Hall,Tsungming Tu Complex (TTC),798,642,498,18,35,classroom,classroom,triangle_violation_gt25m
+Mugar Hall,Barnum Hall,175,200,122,18,20,classroom,classroom,triangle_violation_gt25m
+Mugar Hall,Braker Hall,417,404,336,18,24,classroom,classroom,triangle_violation_gt25m
+Mugar Hall,Bromfield-Pearson,713,572,542,18,13,classroom,classroom,
+Mugar Hall,Cabot Center,175,180,56,18,19,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Mugar Hall,East Hall,379,331,283,18,12,classroom,classroom,triangle_violation_gt25m
+Mugar Hall,Eaton Hall,400,391,309,18,24,classroom,classroom,triangle_violation_gt25m
+Mugar Hall,Eliot-Pearson,1198,938,685,18,19,classroom,classroom,triangle_violation_gt25m
+Mugar Hall,Goddard Hall,49,74,50,18,22,classroom,classroom,
+Mugar Hall,Granoff Music Center,613,506,479,18,20,classroom,classroom,triangle_violation_gt25m
+Mugar Hall,Halligan Hall,905,720,486,18,25,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Mugar Hall,Jackson Gym,697,572,415,18,26,classroom,classroom,direction_mismatch_gt50m
+Mugar Hall,Joyce Cummings Center (JCC),800,648,463,18,31,classroom,classroom,triangle_violation_gt25m
+Mugar Hall,Lane Hall,347,324,234,18,16,classroom,classroom,triangle_violation_gt25m
+Mugar Hall,Lincoln Filene Hall,461,403,364,18,26,classroom,classroom,triangle_violation_gt25m
+Mugar Hall,Miner Hall,473,446,383,18,17,classroom,classroom,triangle_violation_gt25m
+Mugar Hall,Olin Center,176,191,94,18,29,classroom,classroom,triangle_violation_gt25m
+Mugar Hall,Paige Hall,473,446,388,18,17,classroom,classroom,triangle_violation_gt25m
+Mugar Hall,Pearson Chemical Laboratory,446,391,356,18,18,classroom,classroom,
+Mugar Hall,Science and Technology Center,1295,1001,879,18,25,classroom,classroom,triangle_violation_gt25m
+Mugar Hall,Tisch Library,529,490,326,18,32,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Mugar Hall,Dana Laboratory,136,158,106,18,22,classroom,secondary,triangle_violation_gt25m
+Mugar Hall,Michael Laboratory,512,445,367,18,20,classroom,secondary,
+Mugar Hall,Bray Laboratory,782,639,586,18,30,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Mugar Hall,Psychology Building,837,660,529,18,10,classroom,secondary,triangle_violation_gt25m
+Mugar Hall,Packard Hall,317,292,232,18,18,classroom,secondary,triangle_violation_gt25m
+Mugar Hall,Dowling Hall,673,601,327,18,35,classroom,secondary,triangle_violation_gt25m
+Mugar Hall,Balch Arena Theater,707,583,444,18,30,classroom,secondary,direction_mismatch_gt50m
+Mugar Hall,Tisch Sports and Fitness Center,1118,894,558,18,50,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Olin Center,26 Winthrop Street,329,318,272,33,34,classroom,classroom,
+Olin Center,CLIC (574 Boston Ave),847,700,782,33,39,classroom,classroom,triangle_violation_gt25m
+Olin Center,Aidekman Arts Center,732,594,499,29,30,classroom,classroom,triangle_violation_gt25m
+Olin Center,Tsungming Tu Complex (TTC),604,516,458,33,35,classroom,classroom,
+Olin Center,Barnum Hall,118,145,88,29,20,classroom,classroom,triangle_violation_gt25m
+Olin Center,Braker Hall,245,218,274,33,24,classroom,classroom,shorter_than_straight_line
+Olin Center,Bromfield-Pearson,624,516,507,33,13,classroom,classroom,
+Olin Center,Cabot Center,61,78,49,29,19,classroom,classroom,
+Olin Center,East Hall,188,167,217,33,12,classroom,classroom,shorter_than_straight_line
+Olin Center,Eaton Hall,265,235,267,33,24,classroom,classroom,
+Olin Center,Eliot-Pearson,955,776,592,33,19,classroom,classroom,
+Olin Center,Goddard Hall,78,96,78,29,26,classroom,classroom,
+Olin Center,Granoff Music Center,639,518,478,29,20,classroom,classroom,triangle_violation_gt25m
+Olin Center,Halligan Hall,662,560,404,33,25,classroom,classroom,direction_mismatch_gt50m
+Olin Center,Jackson Gym,722,584,432,29,26,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Olin Center,Joyce Cummings Center (JCC),557,478,390,33,31,classroom,classroom,
+Olin Center,Lane Hall,156,166,140,33,16,classroom,classroom,
+Olin Center,Lincoln Filene Hall,269,238,305,33,26,classroom,classroom,shorter_than_straight_line
+Olin Center,Miner Hall,339,290,340,33,17,classroom,classroom,
+Olin Center,Mugar Hall,176,169,94,29,18,classroom,classroom,triangle_violation_gt25m
+Olin Center,Paige Hall,339,290,337,33,17,classroom,classroom,
+Olin Center,Pearson Chemical Laboratory,472,403,386,29,18,classroom,classroom,triangle_violation_gt25m
+Olin Center,Science and Technology Center,1130,898,847,33,25,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Olin Center,Tisch Library,394,334,303,33,32,classroom,classroom,
+Olin Center,Dana Laboratory,40,72,65,29,22,classroom,secondary,shorter_than_straight_line
+Olin Center,Michael Laboratory,538,457,403,29,20,classroom,secondary,
+Olin Center,Bray Laboratory,586,508,542,33,30,classroom,secondary,
+Olin Center,Psychology Building,594,500,478,33,10,classroom,secondary,
+Olin Center,Packard Hall,125,128,159,33,18,classroom,secondary,shorter_than_straight_line
+Olin Center,Dowling Hall,482,443,241,33,35,classroom,secondary,
+Olin Center,Balch Arena Theater,733,595,457,29,30,classroom,secondary,direction_mismatch_gt50m
+Olin Center,Tisch Sports and Fitness Center,812,695,471,33,50,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Paige Hall,26 Winthrop Street,687,598,594,17,34,classroom,classroom,triangle_violation_gt25m
+Paige Hall,CLIC (574 Boston Ave),508,434,455,17,39,classroom,classroom,triangle_violation_gt25m
+Paige Hall,Aidekman Arts Center,401,364,334,17,30,classroom,classroom,
+Paige Hall,Tsungming Tu Complex (TTC),265,261,128,17,35,classroom,classroom,
+Paige Hall,Barnum Hall,299,288,266,17,20,classroom,classroom,
+Paige Hall,Braker Hall,82,104,74,17,24,classroom,classroom,
+Paige Hall,Bromfield-Pearson,285,261,182,17,13,classroom,classroom,
+Paige Hall,Cabot Center,363,329,339,17,19,classroom,classroom,triangle_violation_gt25m
+Paige Hall,East Hall,140,148,129,17,12,classroom,classroom,
+Paige Hall,Eaton Hall,74,101,84,17,24,classroom,classroom,
+Paige Hall,Eliot-Pearson,616,511,476,17,19,classroom,classroom,
+Paige Hall,Goddard Hall,375,375,338,17,26,classroom,classroom,triangle_violation_gt25m
+Paige Hall,Granoff Music Center,333,298,258,17,20,classroom,classroom,triangle_violation_gt25m
+Paige Hall,Halligan Hall,323,295,206,17,25,classroom,classroom,direction_mismatch_gt50m
+Paige Hall,Jackson Gym,531,461,292,17,26,classroom,classroom,direction_mismatch_gt50m
+Paige Hall,Joyce Cummings Center (JCC),218,213,144,17,31,classroom,classroom,
+Paige Hall,Lane Hall,379,330,317,17,16,classroom,classroom,triangle_violation_gt25m
+Paige Hall,Lincoln Filene Hall,59,86,46,17,26,classroom,classroom,
+Paige Hall,Miner Hall,0,25,34,17,17,classroom,classroom,zero_length;shorter_than_straight_line
+Paige Hall,Mugar Hall,473,448,388,17,18,classroom,classroom,triangle_violation_gt25m
+Paige Hall,Olin Center,338,320,337,17,29,classroom,classroom,
+Paige Hall,Pearson Chemical Laboratory,439,407,315,17,18,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Paige Hall,Science and Technology Center,791,633,516,17,25,classroom,classroom,direction_mismatch_gt50m
+Paige Hall,Tisch Library,102,118,118,17,32,classroom,classroom,shorter_than_straight_line
+Paige Hall,Dana Laboratory,297,277,286,17,21,classroom,secondary,
+Paige Hall,Michael Laboratory,510,457,347,17,18,classroom,secondary,triangle_violation_gt25m
+Paige Hall,Bray Laboratory,248,242,206,17,30,classroom,secondary,
+Paige Hall,Psychology Building,255,235,142,17,10,classroom,secondary,
+Paige Hall,Packard Hall,228,219,187,17,15,classroom,secondary,triangle_violation_gt25m
+Paige Hall,Dowling Hall,353,309,196,17,35,classroom,secondary,
+Paige Hall,Balch Arena Theater,523,457,291,17,30,classroom,secondary,direction_mismatch_gt50m
+Paige Hall,Tisch Sports and Fitness Center,473,430,303,17,50,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Pearson Chemical Laboratory,26 Winthrop Street,851,747,643,18,34,classroom,classroom,triangle_violation_gt25m
+Pearson Chemical Laboratory,CLIC (574 Boston Ave),683,560,548,15,39,classroom,classroom,
+Pearson Chemical Laboratory,Aidekman Arts Center,282,241,135,15,30,classroom,classroom,
+Pearson Chemical Laboratory,Tsungming Tu Complex (TTC),470,403,330,15,35,classroom,classroom,
+Pearson Chemical Laboratory,Barnum Hall,363,363,304,18,20,classroom,classroom,
+Pearson Chemical Laboratory,Braker Hall,382,385,338,18,24,classroom,classroom,
+Pearson Chemical Laboratory,Bromfield-Pearson,448,372,340,15,13,classroom,classroom,
+Pearson Chemical Laboratory,Cabot Center,471,453,348,18,19,classroom,classroom,direction_mismatch_gt50m
+Pearson Chemical Laboratory,East Hall,368,363,339,18,12,classroom,classroom,direction_mismatch_gt50m
+Pearson Chemical Laboratory,Eaton Hall,366,372,260,18,24,classroom,classroom,
+Pearson Chemical Laboratory,Eliot-Pearson,1007,809,784,15,19,classroom,classroom,
+Pearson Chemical Laboratory,Goddard Hall,394,395,323,18,26,classroom,classroom,
+Pearson Chemical Laboratory,Granoff Music Center,188,165,176,15,20,classroom,classroom,
+Pearson Chemical Laboratory,Halligan Hall,714,593,518,15,25,classroom,classroom,direction_mismatch_gt50m
+Pearson Chemical Laboratory,Jackson Gym,285,240,77,15,26,classroom,classroom,large_detour;direction_mismatch_gt50m
+Pearson Chemical Laboratory,Joyce Cummings Center (JCC),609,521,459,15,31,classroom,classroom,
+Pearson Chemical Laboratory,Lane Hall,643,597,473,18,16,classroom,classroom,triangle_violation_gt25m
+Pearson Chemical Laboratory,Lincoln Filene Hall,408,407,337,18,26,classroom,classroom,
+Pearson Chemical Laboratory,Miner Hall,401,382,284,15,21,classroom,classroom,
+Pearson Chemical Laboratory,Mugar Hall,446,430,356,18,18,classroom,classroom,
+Pearson Chemical Laboratory,Olin Center,472,464,386,18,29,classroom,classroom,
+Pearson Chemical Laboratory,Paige Hall,521,461,315,15,17,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Pearson Chemical Laboratory,Science and Technology Center,967,758,619,15,25,classroom,classroom,
+Pearson Chemical Laboratory,Tisch Library,405,390,200,15,32,classroom,classroom,direction_mismatch_gt50m
+Pearson Chemical Laboratory,Dana Laboratory,431,419,324,18,22,classroom,secondary,triangle_violation_gt25m
+Pearson Chemical Laboratory,Michael Laboratory,66,80,31,18,20,classroom,secondary,
+Pearson Chemical Laboratory,Bray Laboratory,516,438,409,15,30,classroom,secondary,
+Pearson Chemical Laboratory,Psychology Building,581,477,394,15,10,classroom,secondary,
+Pearson Chemical Laboratory,Packard Hall,418,405,351,18,15,classroom,secondary,
+Pearson Chemical Laboratory,Dowling Hall,719,599,441,15,35,classroom,secondary,
+Pearson Chemical Laboratory,Balch Arena Theater,295,250,111,15,30,classroom,secondary,large_detour;direction_mismatch_gt50m
+Pearson Chemical Laboratory,Tisch Sports and Fitness Center,839,720,614,15,50,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Science and Technology Center,26 Winthrop Street,1424,1170,1110,25,34,classroom,classroom,triangle_violation_gt25m
+Science and Technology Center,CLIC (574 Boston Ave),272,244,71,25,37,classroom,classroom,large_detour
+Science and Technology Center,Aidekman Arts Center,937,773,506,25,30,classroom,classroom,triangle_violation_gt25m
+Science and Technology Center,Tsungming Tu Complex (TTC),590,489,390,25,35,classroom,classroom,triangle_violation_gt25m
+Science and Technology Center,Barnum Hall,1090,939,766,25,20,classroom,classroom,triangle_violation_gt25m
+Science and Technology Center,Braker Hall,819,716,588,25,24,classroom,classroom,direction_mismatch_gt50m
+Science and Technology Center,Bromfield-Pearson,610,489,340,25,13,classroom,classroom,triangle_violation_gt25m
+Science and Technology Center,Cabot Center,1099,943,839,25,19,classroom,classroom,triangle_violation_gt25m
+Science and Technology Center,East Hall,876,760,645,25,12,classroom,classroom,direction_mismatch_gt50m
+Science and Technology Center,Eaton Hall,810,713,579,25,24,classroom,classroom,direction_mismatch_gt50m
+Science and Technology Center,Eliot-Pearson,956,761,775,25,19,classroom,classroom,
+Science and Technology Center,Goddard Hall,1180,995,830,25,26,classroom,classroom,triangle_violation_gt25m
+Science and Technology Center,Granoff Music Center,779,634,443,25,20,classroom,classroom,
+Science and Technology Center,Halligan Hall,663,538,593,25,25,classroom,classroom,direction_mismatch_gt50m
+Science and Technology Center,Jackson Gym,1047,840,543,25,26,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Science and Technology Center,Joyce Cummings Center (JCC),676,570,546,25,31,classroom,classroom,
+Science and Technology Center,Lane Hall,1177,968,831,25,16,classroom,classroom,triangle_violation_gt25m
+Science and Technology Center,Lincoln Filene Hall,795,698,557,25,26,classroom,classroom,direction_mismatch_gt50m
+Science and Technology Center,Miner Hall,737,637,507,25,17,classroom,classroom,direction_mismatch_gt50m
+Science and Technology Center,Mugar Hall,1295,1067,879,25,18,classroom,classroom,triangle_violation_gt25m
+Science and Technology Center,Olin Center,1074,933,847,25,29,classroom,classroom,direction_mismatch_gt50m
+Science and Technology Center,Paige Hall,736,637,516,25,17,classroom,classroom,direction_mismatch_gt50m
+Science and Technology Center,Pearson Chemical Laboratory,967,787,619,25,15,classroom,classroom,
+Science and Technology Center,Tisch Library,893,768,553,25,32,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Science and Technology Center,Dana Laboratory,1033,889,789,25,21,classroom,secondary,
+Science and Technology Center,Michael Laboratory,1023,824,638,25,18,classroom,secondary,
+Science and Technology Center,Bray Laboratory,518,422,314,25,30,classroom,secondary,
+Science and Technology Center,Psychology Building,637,502,387,25,10,classroom,secondary,triangle_violation_gt25m
+Science and Technology Center,Packard Hall,965,832,703,25,15,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Science and Technology Center,Dowling Hall,811,673,693,25,35,classroom,secondary,
+Science and Technology Center,Balch Arena Theater,1039,836,510,25,30,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Science and Technology Center,Tisch Sports and Fitness Center,813,673,642,25,50,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Tisch Library,26 Winthrop Street,682,596,575,55,34,classroom,classroom,triangle_violation_gt25m
+Tisch Library,CLIC (574 Boston Ave),553,483,485,54,39,classroom,classroom,
+Tisch Library,Aidekman Arts Center,294,296,243,54,30,classroom,classroom,direction_mismatch_gt50m
+Tisch Library,Tsungming Tu Complex (TTC),340,327,180,54,35,classroom,classroom,triangle_violation_gt25m
+Tisch Library,Barnum Hall,331,341,217,54,20,classroom,classroom,
+Tisch Library,Braker Hall,105,142,142,55,24,classroom,classroom,shorter_than_straight_line
+Tisch Library,Bromfield-Pearson,317,295,218,54,13,classroom,classroom,direction_mismatch_gt50m
+Tisch Library,Cabot Center,386,368,288,55,19,classroom,classroom,triangle_violation_gt25m
+Tisch Library,East Hall,163,187,159,55,12,classroom,classroom,direction_mismatch_gt50m
+Tisch Library,Eaton Hall,97,139,67,55,24,classroom,classroom,
+Tisch Library,Eliot-Pearson,686,599,585,55,19,classroom,classroom,triangle_violation_gt25m
+Tisch Library,Goddard Hall,372,370,278,54,26,classroom,classroom,direction_mismatch_gt50m
+Tisch Library,Granoff Music Center,186,211,189,54,20,classroom,classroom,direction_mismatch_gt50m
+Tisch Library,Halligan Hall,392,382,318,55,25,classroom,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Tisch Library,Jackson Gym,425,393,189,54,26,classroom,classroom,direction_mismatch_gt50m
+Tisch Library,Joyce Cummings Center (JCC),288,301,259,55,31,classroom,classroom,triangle_violation_gt25m
+Tisch Library,Lane Hall,402,369,334,55,16,classroom,classroom,triangle_violation_gt25m
+Tisch Library,Lincoln Filene Hall,82,125,138,55,26,classroom,classroom,shorter_than_straight_line
+Tisch Library,Miner Hall,29,78,90,55,21,classroom,classroom,shorter_than_straight_line;direction_mismatch_gt50m
+Tisch Library,Mugar Hall,424,406,326,54,18,classroom,classroom,direction_mismatch_gt50m
+Tisch Library,Olin Center,361,358,303,55,29,classroom,classroom,
+Tisch Library,Paige Hall,69,112,118,55,17,classroom,classroom,shorter_than_straight_line;triangle_violation_gt25m
+Tisch Library,Pearson Chemical Laboratory,258,270,200,54,18,classroom,classroom,direction_mismatch_gt50m
+Tisch Library,Science and Technology Center,837,682,553,54,25,classroom,classroom,direction_mismatch_gt50m
+Tisch Library,Dana Laboratory,320,315,241,55,21,classroom,secondary,
+Tisch Library,Michael Laboratory,329,320,231,54,18,classroom,secondary,direction_mismatch_gt50m
+Tisch Library,Bray Laboratory,317,330,271,55,30,classroom,secondary,triangle_violation_gt25m
+Tisch Library,Psychology Building,325,322,228,55,10,classroom,secondary,triangle_violation_gt25m
+Tisch Library,Packard Hall,252,258,195,55,15,classroom,secondary,triangle_violation_gt25m
+Tisch Library,Dowling Hall,422,396,258,55,35,classroom,secondary,triangle_violation_gt25m
+Tisch Library,Balch Arena Theater,416,390,198,54,30,classroom,secondary,direction_mismatch_gt50m
+Tisch Library,Tisch Sports and Fitness Center,543,518,415,55,50,classroom,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Dana Laboratory,26 Winthrop Street,419,360,337,22,34,secondary,classroom,triangle_violation_gt25m
+Dana Laboratory,CLIC (574 Boston Ave),805,661,723,21,39,secondary,classroom,triangle_violation_gt25m
+Dana Laboratory,Aidekman Arts Center,692,553,435,22,30,secondary,classroom,triangle_violation_gt25m
+Dana Laboratory,Tsungming Tu Complex (TTC),562,477,402,21,35,secondary,classroom,
+Dana Laboratory,Barnum Hall,38,68,24,21,20,secondary,classroom,
+Dana Laboratory,Braker Hall,266,230,231,21,24,secondary,classroom,
+Dana Laboratory,Bromfield-Pearson,582,478,449,21,13,secondary,classroom,
+Dana Laboratory,Cabot Center,40,66,53,22,19,secondary,classroom,shorter_than_straight_line
+Dana Laboratory,East Hall,209,178,177,21,12,secondary,classroom,
+Dana Laboratory,Eaton Hall,224,196,211,21,24,secondary,classroom,
+Dana Laboratory,Eliot-Pearson,913,737,594,21,19,secondary,classroom,
+Dana Laboratory,Goddard Hall,38,68,60,22,26,secondary,classroom,shorter_than_straight_line
+Dana Laboratory,Granoff Music Center,598,477,413,22,20,secondary,classroom,triangle_violation_gt25m
+Dana Laboratory,Halligan Hall,620,521,382,21,25,secondary,classroom,direction_mismatch_gt50m
+Dana Laboratory,Jackson Gym,650,540,367,21,26,secondary,classroom,direction_mismatch_gt50m
+Dana Laboratory,Joyce Cummings Center (JCC),515,439,358,21,31,secondary,classroom,
+Dana Laboratory,Lane Hall,212,210,169,22,16,secondary,classroom,
+Dana Laboratory,Lincoln Filene Hall,266,231,259,21,26,secondary,classroom,
+Dana Laboratory,Miner Hall,297,251,286,21,17,secondary,classroom,
+Dana Laboratory,Mugar Hall,136,141,106,22,18,secondary,classroom,triangle_violation_gt25m
+Dana Laboratory,Olin Center,40,77,65,22,29,secondary,classroom,shorter_than_straight_line
+Dana Laboratory,Paige Hall,297,251,286,21,17,secondary,classroom,
+Dana Laboratory,Pearson Chemical Laboratory,401,357,324,21,18,secondary,classroom,
+Dana Laboratory,Science and Technology Center,1033,839,789,21,25,secondary,classroom,
+Dana Laboratory,Tisch Library,353,295,241,21,32,secondary,classroom,
+Dana Laboratory,Michael Laboratory,498,416,343,22,20,secondary,secondary,triangle_violation_gt25m
+Dana Laboratory,Bray Laboratory,545,469,489,21,30,secondary,secondary,
+Dana Laboratory,Psychology Building,552,461,428,21,10,secondary,secondary,
+Dana Laboratory,Packard Hall,155,141,127,21,18,secondary,secondary,
+Dana Laboratory,Dowling Hall,538,487,228,22,35,secondary,secondary,
+Dana Laboratory,Balch Arena Theater,692,554,392,22,30,secondary,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Dana Laboratory,Tisch Sports and Fitness Center,771,656,458,21,50,secondary,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Michael Laboratory,26 Winthrop Street,887,773,655,18,34,secondary,classroom,
+Michael Laboratory,CLIC (574 Boston Ave),740,602,566,18,39,secondary,classroom,
+Michael Laboratory,Aidekman Arts Center,241,206,141,18,30,secondary,classroom,
+Michael Laboratory,Tsungming Tu Complex (TTC),526,446,359,18,35,secondary,classroom,
+Michael Laboratory,Barnum Hall,434,416,323,18,20,secondary,classroom,
+Michael Laboratory,Braker Hall,453,439,368,18,24,secondary,classroom,
+Michael Laboratory,Bromfield-Pearson,504,414,368,18,13,secondary,classroom,
+Michael Laboratory,Cabot Center,537,508,363,20,19,secondary,classroom,direction_mismatch_gt50m
+Michael Laboratory,East Hall,439,416,367,18,12,secondary,classroom,direction_mismatch_gt50m
+Michael Laboratory,Eaton Hall,437,426,291,18,24,secondary,classroom,
+Michael Laboratory,Eliot-Pearson,1064,852,815,18,19,secondary,classroom,
+Michael Laboratory,Goddard Hall,460,449,337,20,26,secondary,classroom,
+Michael Laboratory,Granoff Music Center,245,207,196,18,20,secondary,classroom,
+Michael Laboratory,Halligan Hall,770,635,549,18,25,secondary,classroom,direction_mismatch_gt50m
+Michael Laboratory,Jackson Gym,211,183,95,18,26,secondary,classroom,direction_mismatch_gt50m
+Michael Laboratory,Joyce Cummings Center (JCC),666,564,490,18,31,secondary,classroom,
+Michael Laboratory,Lane Hall,687,629,497,18,16,secondary,classroom,triangle_violation_gt25m
+Michael Laboratory,Lincoln Filene Hall,479,460,368,18,26,secondary,classroom,
+Michael Laboratory,Miner Hall,522,472,315,18,21,secondary,classroom,triangle_violation_gt25m
+Michael Laboratory,Mugar Hall,518,479,367,18,18,secondary,classroom,
+Michael Laboratory,Olin Center,538,518,403,20,29,secondary,classroom,
+Michael Laboratory,Paige Hall,510,481,347,18,17,secondary,classroom,
+Michael Laboratory,Pearson Chemical Laboratory,66,81,31,20,18,secondary,classroom,
+Michael Laboratory,Science and Technology Center,1023,801,638,18,25,secondary,classroom,
+Michael Laboratory,Tisch Library,525,480,231,18,32,secondary,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Michael Laboratory,Dana Laboratory,498,473,343,20,22,secondary,secondary,triangle_violation_gt25m
+Michael Laboratory,Bray Laboratory,573,481,437,18,30,secondary,secondary,
+Michael Laboratory,Psychology Building,637,519,423,18,10,secondary,secondary,
+Michael Laboratory,Packard Hall,489,458,378,18,15,secondary,secondary,
+Michael Laboratory,Dowling Hall,800,650,469,18,35,secondary,secondary,
+Michael Laboratory,Balch Arena Theater,222,194,127,18,30,secondary,secondary,
+Michael Laboratory,Tisch Sports and Fitness Center,921,771,645,18,50,secondary,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Bray Laboratory,26 Winthrop Street,990,840,799,30,34,secondary,classroom,triangle_violation_gt25m
+Bray Laboratory,CLIC (574 Boston Ave),234,217,258,30,39,secondary,classroom,shorter_than_straight_line
+Bray Laboratory,Aidekman Arts Center,466,415,353,30,30,secondary,classroom,triangle_violation_gt25m
+Bray Laboratory,Tsungming Tu Complex (TTC),46,90,91,30,35,secondary,classroom,shorter_than_straight_line
+Bray Laboratory,Barnum Hall,546,539,468,30,20,secondary,classroom,
+Bray Laboratory,Braker Hall,330,354,276,30,24,secondary,classroom,
+Bray Laboratory,Bromfield-Pearson,66,90,71,30,13,secondary,classroom,
+Bray Laboratory,Cabot Center,610,580,541,30,19,secondary,classroom,
+Bray Laboratory,East Hall,388,399,334,30,12,secondary,classroom,
+Bray Laboratory,Eaton Hall,321,352,278,30,24,secondary,classroom,
+Bray Laboratory,Eliot-Pearson,640,527,532,30,19,secondary,classroom,
+Bray Laboratory,Goddard Hall,623,625,537,30,26,secondary,classroom,triangle_violation_gt25m
+Bray Laboratory,Granoff Music Center,328,307,261,30,20,secondary,classroom,
+Bray Laboratory,Halligan Hall,347,321,300,30,25,secondary,classroom,direction_mismatch_gt50m
+Bray Laboratory,Jackson Gym,608,518,350,30,26,secondary,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Bray Laboratory,Joyce Cummings Center (JCC),242,249,243,30,31,secondary,classroom,
+Bray Laboratory,Lane Hall,743,645,517,30,16,secondary,classroom,triangle_violation_gt25m
+Bray Laboratory,Lincoln Filene Hall,306,337,244,30,26,secondary,classroom,
+Bray Laboratory,Miner Hall,248,275,203,30,17,secondary,classroom,
+Bray Laboratory,Mugar Hall,721,698,586,30,18,secondary,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Bray Laboratory,Olin Center,586,571,542,30,29,secondary,classroom,
+Bray Laboratory,Paige Hall,248,275,206,30,17,secondary,classroom,
+Bray Laboratory,Pearson Chemical Laboratory,516,459,409,30,15,secondary,classroom,
+Bray Laboratory,Science and Technology Center,518,415,314,30,25,secondary,classroom,
+Bray Laboratory,Tisch Library,349,369,271,30,32,secondary,classroom,
+Bray Laboratory,Dana Laboratory,545,528,489,30,21,secondary,secondary,
+Bray Laboratory,Michael Laboratory,573,496,437,30,18,secondary,secondary,
+Bray Laboratory,Psychology Building,93,103,74,30,10,secondary,secondary,
+Bray Laboratory,Packard Hall,476,470,393,30,15,secondary,secondary,triangle_violation_gt25m
+Bray Laboratory,Dowling Hall,377,351,379,30,35,secondary,secondary,
+Bray Laboratory,Balch Arena Theater,599,514,328,30,30,secondary,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Bray Laboratory,Tisch Sports and Fitness Center,497,456,371,30,50,secondary,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Psychology Building,26 Winthrop Street,908,767,730,10,34,secondary,classroom,triangle_violation_gt25m
+Psychology Building,CLIC (574 Boston Ave),354,288,332,10,39,secondary,classroom,triangle_violation_gt25m
+Psychology Building,Aidekman Arts Center,541,452,362,10,30,secondary,classroom,triangle_violation_gt25m
+Psychology Building,Tsungming Tu Complex (TTC),111,121,68,10,35,secondary,classroom,
+Psychology Building,Barnum Hall,554,525,408,10,20,secondary,classroom,
+Psychology Building,Braker Hall,338,341,207,10,24,secondary,classroom,
+Psychology Building,Bromfield-Pearson,131,121,96,10,13,secondary,classroom,
+Psychology Building,Cabot Center,618,566,481,10,19,secondary,classroom,triangle_violation_gt25m
+Psychology Building,East Hall,395,385,265,10,12,secondary,classroom,
+Psychology Building,Eaton Hall,329,338,221,10,24,secondary,classroom,
+Psychology Building,Eliot-Pearson,566,453,478,10,19,secondary,classroom,
+Psychology Building,Goddard Hall,630,612,479,10,26,secondary,classroom,triangle_violation_gt25m
+Psychology Building,Granoff Music Center,392,338,270,10,20,secondary,classroom,
+Psychology Building,Halligan Hall,273,247,232,10,25,secondary,classroom,direction_mismatch_gt50m
+Psychology Building,Jackson Gym,672,549,345,10,26,secondary,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Psychology Building,Joyce Cummings Center (JCC),195,195,172,10,31,secondary,classroom,
+Psychology Building,Lane Hall,696,591,445,10,16,secondary,classroom,triangle_violation_gt25m
+Psychology Building,Lincoln Filene Hall,314,323,175,10,26,secondary,classroom,
+Psychology Building,Miner Hall,255,262,147,10,17,secondary,classroom,
+Psychology Building,Mugar Hall,837,717,529,10,18,secondary,classroom,triangle_violation_gt25m
+Psychology Building,Olin Center,593,557,478,10,29,secondary,classroom,
+Psychology Building,Paige Hall,255,261,142,10,17,secondary,classroom,
+Psychology Building,Pearson Chemical Laboratory,581,490,394,10,15,secondary,classroom,
+Psychology Building,Science and Technology Center,637,487,387,10,25,secondary,classroom,triangle_violation_gt25m
+Psychology Building,Tisch Library,357,355,228,10,32,secondary,classroom,
+Psychology Building,Dana Laboratory,552,514,428,10,21,secondary,secondary,
+Psychology Building,Michael Laboratory,637,527,423,10,18,secondary,secondary,
+Psychology Building,Bray Laboratory,93,96,74,10,30,secondary,secondary,
+Psychology Building,Packard Hall,484,456,325,10,15,secondary,secondary,triangle_violation_gt25m
+Psychology Building,Dowling Hall,330,298,306,10,35,secondary,secondary,
+Psychology Building,Balch Arena Theater,652,539,330,10,30,secondary,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Psychology Building,Tisch Sports and Fitness Center,423,382,310,10,50,secondary,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Packard Hall,26 Winthrop Street,448,400,407,18,34,secondary,classroom,
+Packard Hall,CLIC (574 Boston Ave),736,610,641,15,39,secondary,classroom,triangle_violation_gt25m
+Packard Hall,Aidekman Arts Center,560,472,431,15,30,secondary,classroom,
+Packard Hall,Tsungming Tu Complex (TTC),493,427,314,15,35,secondary,classroom,triangle_violation_gt25m
+Packard Hall,Barnum Hall,151,165,117,18,20,secondary,classroom,
+Packard Hall,Braker Hall,102,105,118,15,24,secondary,classroom,shorter_than_straight_line
+Packard Hall,Bromfield-Pearson,513,427,366,15,13,secondary,classroom,triangle_violation_gt25m
+Packard Hall,Cabot Center,220,198,177,18,19,secondary,classroom,
+Packard Hall,East Hall,65,68,60,15,12,secondary,classroom,
+Packard Hall,Eaton Hall,155,145,137,15,24,secondary,classroom,
+Packard Hall,Eliot-Pearson,844,687,479,15,19,secondary,classroom,triangle_violation_gt25m
+Packard Hall,Goddard Hall,219,203,187,18,26,secondary,classroom,triangle_violation_gt25m
+Packard Hall,Granoff Music Center,472,402,384,15,20,secondary,classroom,triangle_violation_gt25m
+Packard Hall,Halligan Hall,551,471,255,15,25,secondary,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Packard Hall,Jackson Gym,668,548,370,15,26,secondary,classroom,direction_mismatch_gt50m
+Packard Hall,Joyce Cummings Center (JCC),447,389,232,15,31,secondary,classroom,triangle_violation_gt25m
+Packard Hall,Lane Hall,168,172,140,18,16,secondary,classroom,
+Packard Hall,Lincoln Filene Hall,147,140,149,15,26,secondary,classroom,
+Packard Hall,Miner Hall,228,200,199,15,17,secondary,classroom,triangle_violation_gt25m
+Packard Hall,Mugar Hall,317,276,232,18,18,secondary,classroom,triangle_violation_gt25m
+Packard Hall,Olin Center,141,149,159,18,29,secondary,classroom,shorter_than_straight_line
+Packard Hall,Paige Hall,228,200,187,15,17,secondary,classroom,triangle_violation_gt25m
+Packard Hall,Pearson Chemical Laboratory,418,365,351,15,18,secondary,classroom,
+Packard Hall,Science and Technology Center,1020,809,703,15,25,secondary,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Packard Hall,Tisch Library,261,226,195,15,32,secondary,classroom,
+Packard Hall,Dana Laboratory,155,145,127,18,21,secondary,secondary,
+Packard Hall,Michael Laboratory,489,415,378,15,18,secondary,secondary,
+Packard Hall,Bray Laboratory,476,418,393,15,30,secondary,secondary,triangle_violation_gt25m
+Packard Hall,Psychology Building,484,410,325,15,10,secondary,secondary,triangle_violation_gt25m
+Packard Hall,Dowling Hall,534,474,108,18,35,secondary,secondary,large_detour
+Packard Hall,Balch Arena Theater,679,559,385,15,30,secondary,secondary,direction_mismatch_gt50m
+Packard Hall,Tisch Sports and Fitness Center,702,606,334,15,50,secondary,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Dowling Hall,26 Winthrop Street,574,520,443,35,34,secondary,classroom,
+Dowling Hall,CLIC (574 Boston Ave),637,526,637,35,39,secondary,classroom,triangle_violation_gt25m
+Dowling Hall,Aidekman Arts Center,704,574,502,35,30,secondary,classroom,triangle_violation_gt25m
+Dowling Hall,Tsungming Tu Complex (TTC),394,352,318,35,35,secondary,classroom,
+Dowling Hall,Barnum Hall,651,588,222,35,20,secondary,classroom,large_detour;triangle_violation_gt25m
+Dowling Hall,Braker Hall,435,403,126,35,24,secondary,classroom,large_detour
+Dowling Hall,Bromfield-Pearson,414,352,372,35,13,secondary,classroom,
+Dowling Hall,Cabot Center,558,521,271,35,19,secondary,classroom,
+Dowling Hall,East Hall,493,448,102,35,12,secondary,classroom,large_detour
+Dowling Hall,Eaton Hall,426,400,191,35,24,secondary,classroom,
+Dowling Hall,Eliot-Pearson,676,542,371,35,19,secondary,classroom,
+Dowling Hall,Goddard Hall,575,539,287,35,26,secondary,classroom,
+Dowling Hall,Granoff Music Center,556,459,439,35,20,secondary,classroom,
+Dowling Hall,Halligan Hall,363,311,164,35,25,secondary,classroom,direction_mismatch_gt50m
+Dowling Hall,Jackson Gym,835,671,446,35,26,secondary,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Dowling Hall,Joyce Cummings Center (JCC),250,233,165,35,31,secondary,classroom,
+Dowling Hall,Lane Hall,366,343,150,35,16,secondary,classroom,
+Dowling Hall,Lincoln Filene Hall,411,386,150,35,26,secondary,classroom,large_detour
+Dowling Hall,Miner Hall,353,324,222,35,17,secondary,classroom,
+Dowling Hall,Mugar Hall,673,612,327,35,18,secondary,classroom,triangle_violation_gt25m
+Dowling Hall,Olin Center,497,485,241,35,29,secondary,classroom,
+Dowling Hall,Paige Hall,353,324,196,35,17,secondary,classroom,
+Dowling Hall,Pearson Chemical Laboratory,744,612,441,35,15,secondary,classroom,triangle_violation_gt25m
+Dowling Hall,Science and Technology Center,811,663,693,35,25,secondary,classroom,
+Dowling Hall,Tisch Library,455,417,258,35,32,secondary,classroom,
+Dowling Hall,Dana Laboratory,538,515,228,35,22,secondary,secondary,
+Dowling Hall,Michael Laboratory,800,649,469,35,18,secondary,secondary,
+Dowling Hall,Bray Laboratory,377,334,379,35,30,secondary,secondary,
+Dowling Hall,Psychology Building,330,286,306,35,10,secondary,secondary,
+Dowling Hall,Packard Hall,534,499,108,35,18,secondary,secondary,large_detour
+Dowling Hall,Balch Arena Theater,827,667,456,35,30,secondary,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Dowling Hall,Tisch Sports and Fitness Center,514,446,231,35,50,secondary,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Balch Arena Theater,26 Winthrop Street,944,828,725,40,34,secondary,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Balch Arena Theater,CLIC (574 Boston Ave),552,472,439,40,39,secondary,classroom,direction_mismatch_gt50m
+Balch Arena Theater,Aidekman Arts Center,150,159,46,40,30,secondary,classroom,
+Balch Arena Theater,Tsungming Tu Complex (TTC),338,315,262,40,35,secondary,classroom,direction_mismatch_gt50m
+Balch Arena Theater,Barnum Hall,456,448,370,40,20,secondary,classroom,direction_mismatch_gt50m
+Balch Arena Theater,Braker Hall,346,358,336,40,24,secondary,classroom,direction_mismatch_gt50m
+Balch Arena Theater,Bromfield-Pearson,316,283,258,40,13,secondary,classroom,direction_mismatch_gt50m
+Balch Arena Theater,Cabot Center,565,534,426,40,19,secondary,classroom,direction_mismatch_gt50m
+Balch Arena Theater,East Hall,413,419,356,40,12,secondary,classroom,direction_mismatch_gt50m
+Balch Arena Theater,Eaton Hall,337,355,265,40,24,secondary,classroom,direction_mismatch_gt50m
+Balch Arena Theater,Eliot-Pearson,850,713,766,40,19,secondary,classroom,direction_mismatch_gt50m
+Balch Arena Theater,Goddard Hall,488,476,405,40,26,secondary,classroom,direction_mismatch_gt50m
+Balch Arena Theater,Granoff Music Center,56,83,72,40,20,secondary,classroom,shorter_than_straight_line;direction_mismatch_gt50m
+Balch Arena Theater,Halligan Hall,582,505,497,40,25,secondary,classroom,direction_mismatch_gt50m
+Balch Arena Theater,Jackson Gym,281,256,34,40,26,secondary,classroom,
+Balch Arena Theater,Joyce Cummings Center (JCC),453,415,433,40,31,secondary,classroom,direction_mismatch_gt50m
+Balch Arena Theater,Lane Hall,675,660,521,40,16,secondary,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Balch Arena Theater,Lincoln Filene Hall,322,341,326,40,26,secondary,classroom,direction_mismatch_gt50m
+Balch Arena Theater,Miner Hall,269,294,257,40,21,secondary,classroom,direction_mismatch_gt50m
+Balch Arena Theater,Mugar Hall,557,528,444,40,18,secondary,classroom,direction_mismatch_gt50m
+Balch Arena Theater,Olin Center,582,562,457,40,29,secondary,classroom,direction_mismatch_gt50m
+Balch Arena Theater,Paige Hall,310,328,291,40,17,secondary,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Balch Arena Theater,Pearson Chemical Laboratory,132,152,111,40,15,secondary,classroom,direction_mismatch_gt50m
+Balch Arena Theater,Science and Technology Center,835,670,510,40,25,secondary,classroom,direction_mismatch_gt50m
+Balch Arena Theater,Tisch Library,273,302,198,40,32,secondary,classroom,direction_mismatch_gt50m
+Balch Arena Theater,Dana Laboratory,542,517,392,40,22,secondary,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Balch Arena Theater,Michael Laboratory,188,189,127,40,18,secondary,secondary,
+Balch Arena Theater,Bray Laboratory,384,350,328,40,30,secondary,secondary,direction_mismatch_gt50m
+Balch Arena Theater,Psychology Building,449,389,330,40,10,secondary,secondary,direction_mismatch_gt50m
+Balch Arena Theater,Packard Hall,463,461,385,40,15,secondary,secondary,direction_mismatch_gt50m
+Balch Arena Theater,Dowling Hall,612,519,456,40,35,secondary,secondary,direction_mismatch_gt50m
+Balch Arena Theater,Tisch Sports and Fitness Center,733,640,593,40,50,secondary,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Tisch Sports and Fitness Center,26 Winthrop Street,1032,886,632,60,34,secondary,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Tisch Sports and Fitness Center,CLIC (574 Boston Ave),644,564,606,60,39,secondary,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Tisch Sports and Fitness Center,Aidekman Arts Center,711,638,634,60,30,secondary,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Tisch Sports and Fitness Center,Tsungming Tu Complex (TTC),400,407,364,60,35,secondary,classroom,direction_mismatch_gt50m
+Tisch Sports and Fitness Center,Barnum Hall,658,652,451,60,20,secondary,classroom,direction_mismatch_gt50m
+Tisch Sports and Fitness Center,Braker Hall,441,468,281,60,24,secondary,classroom,direction_mismatch_gt50m
+Tisch Sports and Fitness Center,Bromfield-Pearson,420,407,406,60,13,secondary,classroom,direction_mismatch_gt50m
+Tisch Sports and Fitness Center,Cabot Center,722,693,503,60,19,secondary,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Tisch Sports and Fitness Center,East Hall,499,512,303,60,12,secondary,classroom,direction_mismatch_gt50m
+Tisch Sports and Fitness Center,Eaton Hall,433,465,357,60,24,secondary,classroom,direction_mismatch_gt50m
+Tisch Sports and Fitness Center,Eliot-Pearson,219,226,174,61,19,secondary,classroom,direction_mismatch_gt50m
+Tisch Sports and Fitness Center,Goddard Hall,734,739,519,60,26,secondary,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Tisch Sports and Fitness Center,Granoff Music Center,562,524,551,60,20,secondary,classroom,direction_mismatch_gt50m
+Tisch Sports and Fitness Center,Halligan Hall,159,186,97,60,25,secondary,classroom,direction_mismatch_gt50m
+Tisch Sports and Fitness Center,Jackson Gym,842,735,595,60,26,secondary,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Tisch Sports and Fitness Center,Joyce Cummings Center (JCC),169,208,160,60,31,secondary,classroom,direction_mismatch_gt50m
+Tisch Sports and Fitness Center,Lane Hall,785,691,356,60,16,secondary,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Tisch Sports and Fitness Center,Lincoln Filene Hall,418,450,277,60,26,secondary,classroom,direction_mismatch_gt50m
+Tisch Sports and Fitness Center,Miner Hall,359,388,336,60,17,secondary,classroom,direction_mismatch_gt50m
+Tisch Sports and Fitness Center,Mugar Hall,832,812,558,60,18,secondary,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Tisch Sports and Fitness Center,Olin Center,697,684,471,60,29,secondary,classroom,direction_mismatch_gt50m
+Tisch Sports and Fitness Center,Paige Hall,359,388,303,60,17,secondary,classroom,direction_mismatch_gt50m
+Tisch Sports and Fitness Center,Pearson Chemical Laboratory,750,676,614,60,15,secondary,classroom,direction_mismatch_gt50m;triangle_violation_gt25m
+Tisch Sports and Fitness Center,Science and Technology Center,699,607,642,60,25,secondary,classroom,direction_mismatch_gt50m
+Tisch Sports and Fitness Center,Tisch Library,461,482,415,60,32,secondary,classroom,direction_mismatch_gt50m
+Tisch Sports and Fitness Center,Dana Laboratory,656,641,458,60,21,secondary,secondary,direction_mismatch_gt50m
+Tisch Sports and Fitness Center,Michael Laboratory,807,713,645,60,18,secondary,secondary,direction_mismatch_gt50m
+Tisch Sports and Fitness Center,Bray Laboratory,383,371,371,60,30,secondary,secondary,direction_mismatch_gt50m
+Tisch Sports and Fitness Center,Psychology Building,309,303,310,60,10,secondary,secondary,direction_mismatch_gt50m
+Tisch Sports and Fitness Center,Packard Hall,587,583,334,60,15,secondary,secondary,direction_mismatch_gt50m;triangle_violation_gt25m
+Tisch Sports and Fitness Center,Dowling Hall,434,414,231,60,35,secondary,secondary,direction_mismatch_gt50m
+Tisch Sports and Fitness Center,Balch Arena Theater,833,731,593,60,30,secondary,secondary,direction_mismatch_gt50m;triangle_violation_gt25m

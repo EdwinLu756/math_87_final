@@ -1,0 +1,34 @@
+id,name,address,lat,lon,tier,notes
+m013,26 Winthrop Street,26 Winthrop Street,42.410364,-71.123084,classroom,
+m131,CLIC (574 Boston Ave),574 Boston Avenue,42.403759,-71.113999,classroom,
+m019,Aidekman Arts Center,40 Talbot Avenue,42.404078,-71.11929,classroom,Includes Cohen Auditorium
+m205,Tsungming Tu Complex (TTC),200 College Avenue,42.405919,-71.116713,classroom,Formerly SEC; includes Anderson Hall + Robinson Hall + research wing
+m004,Barnum Hall,163 Packard Avenue,42.407633,-71.120719,classroom,
+m007,Braker Hall,8 Upper Campus Road,42.407401,-71.118133,classroom,
+m002,Bromfield-Pearson,503 Boston Avenue,42.405482,-71.116415,classroom,
+m151,Cabot Center,170 Packard Avenue,42.407941,-71.121509,classroom,Fletcher School
+m038,East Hall,6 The Green,42.40767,-71.118745,classroom,
+m010,Eaton Hall,5 The Green,42.406833,-71.118683,classroom,
+m012a,Eliot-Pearson,105 College Avenue,42.410473,-71.114624,classroom,
+m014,Goddard Hall,160 Packard Avenue,42.407692,-71.121613,classroom,Fletcher School
+m195,Granoff Music Center,20 Talbot Avenue,42.404578,-71.118388,classroom,Includes Distler Hall
+m026,Halligan Hall,171 College Avenue,42.408393,-71.116305,classroom,
+m040,Jackson Gym,50 Talbot Avenue,42.404636,-71.119621,classroom,Dance studios
+m011,Joyce Cummings Center (JCC),177 College Avenue,42.407824,-71.116534,classroom,
+m006,Lane Hall,2 North Hill Road,42.409145,-71.119922,classroom,
+m015,Lincoln Filene Hall,10 Upper Campus Road,42.407224,-71.117832,classroom,
+m017,Miner Hall,14 Upper Campus Road,42.406559,-71.117849,classroom,
+m018,Mugar Hall,160R Packard Avenue,42.407854,-71.122177,classroom,Fletcher School
+m086,Olin Center,180 Packard Avenue,42.408332,-71.121229,classroom,
+m027,Paige Hall,12 Upper Campus Road,42.406832,-71.117664,classroom,
+m009,Pearson Chemical Laboratory,62 Talbot Avenue,42.404908,-71.120487,classroom,
+m028,Science and Technology Center,4 Colby Street,42.403589,-71.113161,classroom,
+m024,Tisch Library,35 Professors Row,42.406242,-71.118857,classroom,
+m001,Dana Laboratory,165 Packard Avenue,42.407804,-71.120892,secondary,Lab building adjoining Barnum; no rooms in AV list
+m016,Michael Laboratory,62 Talbot Avenue,42.404724,-71.120773,secondary,Chemistry labs adjoining Pearson; no rooms in AV list
+m008,Bray Laboratory,504 Boston Avenue,42.405744,-71.115631,secondary,Engineering lab; no rooms in AV list
+m021,Psychology Building,490 Boston Avenue,42.406314,-71.116086,secondary,Only a conference room in AV list
+m034,Packard Hall,4 The Green,42.407955,-71.119359,secondary,Only a conference room in AV list
+m023,Dowling Hall,419 Boston Avenue,42.408529,-71.1183,secondary,Mostly student services; some meeting rooms in AV list
+m019b,Balch Arena Theater,40 Talbot Avenue,42.40449,-71.119253,secondary,Theater; part of the Aidekman complex
+m202,Tisch Sports and Fitness Center,161 College Avenue,42.409081,-71.115584,secondary,Multipurpose/athletics rooms in AV list

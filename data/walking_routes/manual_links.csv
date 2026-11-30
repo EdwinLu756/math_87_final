@@ -1,0 +1,3 @@
+from_id,to_id,distance_m,time_s,source
+m023,m034,109.6,,OSM ways 184471385 (bridge) + 184471386 + 1358195769; straight connectors to building points; no elevator or stair time
+m023,m038,116.6,,OSM ways 184471385 (bridge) + 184471386 + 1358195769; straight connectors to building points; no elevator or stair time
